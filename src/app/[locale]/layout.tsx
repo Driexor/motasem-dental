@@ -7,6 +7,7 @@ import { routing } from '@/i18n/routing';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import WhatsAppButton from '@/components/layout/whatsapp-button';
+import { generateLocalBusinessSchema, generateWebsiteSchema } from '@/lib/seo';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -40,15 +41,16 @@ export async function generateMetadata({
         ? '%s | عيادة د. معتصم البسيوني'
         : '%s | Dr. Motasem Dental Clinic',
       default: isArabic
-        ? 'عيادة د. معتصم البسيوني لطب الأسنان'
-        : 'Dr. Motasem Al Basyouni Dental Clinic',
+        ? 'طبيب أسنان في عمان | عيادة د. معتصم البسيوني - جبل التاج'
+        : 'Dentist in Amman | Dr. Motasem Al Basyouni Dental Clinic',
     },
     description: isArabic
-      ? 'عيادة أسنان متخصصة في عمان، الأردن - زراعة الأسنان، تجميل الأسنان، علاج العصب، تقويم الأسنان'
-      : 'Specialized dental clinic in Amman, Jordan - Dental implants, cosmetic dentistry, root canal treatment, orthodontics',
+      ? 'أفضل طبيب أسنان في عمان، جبل التاج. عيادة د. معتصم البسيوني متخصصة في زراعة الأسنان، تجميل الأسنان، تبييض، تقويم، علاج عصب. متاح 24/7 وحالات الطوارئ. احجز موعدك الآن!'
+      : 'Best dentist in Amman, Jabal Al-Taj. Dr. Motasem Al Basyouni clinic specializes in dental implants, cosmetic dentistry, whitening, orthodontics, root canal. Available 24/7 with emergency care. Book now!',
     keywords: isArabic
-      ? ['طبيب أسنان', 'عمان', 'الأردن', 'زراعة أسنان', 'تجميل أسنان', 'علاج عصب']
-      : ['dentist', 'Amman', 'Jordan', 'dental implants', 'cosmetic dentistry', 'root canal'],
+      ? ['طبيب أسنان عمان', 'طبيب أسنان في عمان', 'عيادة أسنان عمان', 'أفضل طبيب أسنان في عمان', 'دكتور أسنان عمان', 'زراعة أسنان عمان', 'تجميل أسنان عمان', 'تبييض أسنان عمان', 'تقويم أسنان عمان', 'علاج عصب عمان', 'خلع ضرس العقل عمان', 'طبيب أسنان جبل التاج', 'عيادة أسنان الأردن', 'dentist amman', 'طوارئ أسنان عمان']
+      : ['dentist in Amman', 'Amman dentist', 'dental clinic Amman', 'best dentist Amman Jordan', 'dental implants Amman', 'cosmetic dentistry Amman', 'teeth whitening Amman', 'orthodontist Amman', 'root canal Amman', 'emergency dentist Amman', 'Jabal Al-Taj dentist', 'Jordan dental clinic', '24/7 dentist Amman'],
+    metadataBase: new URL('https://motasembasyouni.com'),
     alternates: {
       canonical: `/${locale}`,
       languages: {
@@ -59,13 +61,34 @@ export async function generateMetadata({
     },
     openGraph: {
       title: isArabic
-        ? 'عيادة د. معتصم البسيوني لطب الأسنان'
-        : 'Dr. Motasem Al Basyouni Dental Clinic',
+        ? 'طبيب أسنان في عمان | عيادة د. معتصم البسيوني'
+        : 'Dentist in Amman | Dr. Motasem Dental Clinic',
       description: isArabic
-        ? 'عيادة أسنان متخصصة في عمان، الأردن'
-        : 'Specialized dental clinic in Amman, Jordan',
+        ? 'أفضل عيادة أسنان في عمان، الأردن. زراعة، تجميل، تقويم، علاج عصب. متاح 24/7'
+        : 'Best dental clinic in Amman, Jordan. Implants, cosmetics, orthodontics, root canal. Available 24/7',
       locale: isArabic ? 'ar_JO' : 'en_JO',
       type: 'website',
+      siteName: isArabic ? 'عيادة د. معتصم البسيوني' : 'Dr. Motasem Dental Clinic',
+      url: 'https://motasembasyouni.com',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: isArabic ? 'طبيب أسنان في عمان | د. معتصم البسيوني' : 'Dentist in Amman | Dr. Motasem',
+      description: isArabic ? 'عيادة أسنان متخصصة في عمان' : 'Specialized dental clinic in Amman',
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-video-preview': -1,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
+    },
+    verification: {
+      google: 'add-your-google-verification-code',
     },
   };
 }
@@ -89,8 +112,25 @@ export default async function LocaleLayout({
   const direction = locale === 'ar' ? 'rtl' : 'ltr';
   const fontClass = locale === 'ar' ? tajawal.variable : inter.variable;
 
+  const localBusinessSchema = generateLocalBusinessSchema(locale as 'ar' | 'en');
+  const websiteSchema = generateWebsiteSchema(locale as 'ar' | 'en');
+
   return (
     <html lang={locale} dir={direction}>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessSchema),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema),
+          }}
+        />
+      </head>
       <body className={`${inter.variable} ${tajawal.variable} ${fontClass} antialiased min-h-screen flex flex-col`}>
         <NextIntlClientProvider messages={messages}>
           <Header />

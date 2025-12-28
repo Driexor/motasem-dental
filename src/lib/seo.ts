@@ -1,6 +1,6 @@
 import { SITE_CONFIG } from './constants';
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://drmotasem.jo';
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://motasembasyouni.com';
 
 /**
  * Generate LocalBusiness JSON-LD schema
@@ -33,17 +33,12 @@ export function generateLocalBusinessSchema(locale: 'ar' | 'en') {
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'],
-        opens: '09:00',
-        closes: '18:00',
-      },
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: 'Saturday',
-        opens: '09:00',
-        closes: '15:00',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '00:00',
+        closes: '23:59',
       },
     ],
+    isAcceptingNewPatients: true,
     sameAs: [
       SITE_CONFIG.social.instagram,
       SITE_CONFIG.social.facebook,

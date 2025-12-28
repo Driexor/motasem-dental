@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://drmotasem.jo';
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://motasembasyouni.com';
 const locales = ['ar', 'en'];
 const pages = ['', 'services', 'about', 'gallery', 'contact'];
 
