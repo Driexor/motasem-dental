@@ -50,7 +50,7 @@ export default function AboutPreview() {
                     <Award className="w-6 h-6 text-[var(--primary-600)]" />
                   </div>
                   <div>
-                    <p className="font-bold text-[var(--text-primary)]">+10</p>
+                    <p className="font-bold text-[var(--text-primary)]">+4</p>
                     <p className="text-sm text-[var(--text-muted)]">
                       {isRTL ? 'سنوات خبرة' : 'Years Experience'}
                     </p>

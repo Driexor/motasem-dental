@@ -63,7 +63,7 @@ export default function Hero() {
             {/* Features */}
             <div className="grid grid-cols-3 gap-4 mt-12">
               {[
-                { number: '+10', label: isRTL ? 'سنوات خبرة' : 'Years Experience' },
+                { number: '+4', label: isRTL ? 'سنوات خبرة' : 'Years Experience' },
                 { number: '+500', label: isRTL ? 'مريض سعيد' : 'Happy Patients' },
                 { number: '6', label: isRTL ? 'خدمات متخصصة' : 'Services' },
               ].map((stat, index) => (
