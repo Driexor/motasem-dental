@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" fill="none">
+  <!-- Icon -->
+  <rect x="0" y="5" width="40" height="40" rx="10" fill="#0D9488"/>
+  <path d="M20 10C14 10 10 14 9 19C8 24 7 27 5 31C3 35 3 38 5 41C7 44 9 47 11 47C13 47 14 44 15 41C16 38 17 36 20 36C23 36 24 38 25 41C26 44 27 47 29 47C31 47 33 44 35 41C37 38 37 35 35 31C33 27 32 24 31 19C30 14 26 10 20 10Z" fill="white"/>
+
+  <!-- Text - Dr. Motasem -->
+  <text x="50" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#111827">Dr. Motasem</text>
+</svg>

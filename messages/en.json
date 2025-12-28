@@ -1,0 +1,92 @@
+{
+  "Metadata": {
+    "siteName": "Dr. Motasem Al Basyouni Dental Clinic",
+    "description": "Specialized dental clinic in Amman, Jordan - Dental implants, cosmetic dentistry, root canal treatment, orthodontics"
+  },
+  "Navigation": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "title": "Healthy Smile, Happy Life",
+    "subtitle": "Premium dental care with Dr. Motasem Al Basyouni in Amman, Jordan",
+    "cta": "Book Your Appointment",
+    "secondaryCta": "Explore Our Services"
+  },
+  "Services": {
+    "title": "Our Services",
+    "subtitle": "We offer a comprehensive range of dental services with the latest technology",
+    "generalDentistry": "General Dentistry",
+    "generalDentistryDesc": "Regular checkups, cleanings, fillings, and preventive treatments",
+    "cosmeticDentistry": "Cosmetic Dentistry",
+    "cosmeticDentistryDesc": "Teeth whitening, veneers, smile design",
+    "dentalImplants": "Dental Implants",
+    "dentalImplantsDesc": "Advanced dental implants to restore your smile",
+    "orthodontics": "Orthodontics",
+    "orthodonticsDesc": "Traditional and clear aligners for straight teeth",
+    "rootCanal": "Root Canal Treatment",
+    "rootCanalDesc": "Root canal therapy with latest techniques",
+    "extractions": "Dental Extractions",
+    "extractionsDesc": "Safe tooth extraction including wisdom teeth",
+    "viewAll": "All Services"
+  },
+  "About": {
+    "title": "Dr. Motasem Al Basyouni",
+    "subtitle": "Resident in Restorative Dentistry",
+    "bio": "A dentist with a Bachelor's degree in Dental Medicine, currently a resident in Restorative Dentistry. With over 4 years of experience in all types of dental treatments, we strive to provide the best healthcare for your teeth using the latest technology in a comfortable and safe environment.",
+    "experience": "Extensive Experience",
+    "technology": "Latest Technology",
+    "care": "Personal Care",
+    "learnMore": "Learn More"
+  },
+  "Gallery": {
+    "title": "Our Work",
+    "subtitle": "Real results from our patients",
+    "before": "Before",
+    "after": "After",
+    "viewAll": "View All Cases"
+  },
+  "Testimonials": {
+    "title": "Patient Reviews",
+    "subtitle": "What our patients say about their experience with us"
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to answer your questions",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Working Hours",
+    "weekdays": "Saturday - Thursday",
+    "friday": "Friday",
+    "closed": "Closed",
+    "getDirections": "Get Directions"
+  },
+  "WhatsApp": {
+    "buttonText": "WhatsApp",
+    "tooltip": "Contact via WhatsApp",
+    "defaultMessage": "Hello, I would like to book an appointment at Dr. Motasem's clinic"
+  },
+  "CTA": {
+    "title": "Ready for a New Smile?",
+    "subtitle": "Book your appointment today and get a free consultation",
+    "button": "Book Now"
+  },
+  "Footer": {
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved",
+    "madeWith": "Made with",
+    "inJordan": "in Jordan"
+  },
+  "Common": {
+    "bookAppointment": "Book Appointment",
+    "learnMore": "Learn More",
+    "callNow": "Call Now",
+    "viewMore": "View More"
+  }
+}
