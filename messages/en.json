@@ -145,5 +145,813 @@
     "learnMore": "Learn More",
     "callNow": "Call Now",
     "viewMore": "View More"
+  },
+  "LandingEmergency": {
+    "meta": {
+      "title": "Emergency Dentist in Amman | 24/7 Dental Care | Dr. Motasem",
+      "description": "Need an emergency dentist in Amman? Dr. Motasem's clinic in Jabal Al-Taj is open 24/7 for broken teeth, severe pain, swelling & more. Call +962 79 680 5069."
+    },
+    "hero": {
+      "badge": "Available Now \u2014 24/7 Emergency Care",
+      "title": "Emergency Dental Care in Amman \u2014 Open 24/7",
+      "subtitle": "Don't wait in pain. Dr. Motasem Al Basyouni's clinic in Jabal Al-Taj provides immediate emergency dental treatment around the clock. Walk-ins welcome, 30-minute appointment slots available.",
+      "cta": "Call Now \u2014 +962 79 680 5069",
+      "ctaSecondary": "WhatsApp Us"
+    },
+    "problem": {
+      "title": "Every Minute Counts in a Dental Emergency",
+      "description": "Delaying emergency dental treatment can turn a fixable problem into a permanent one. The longer you wait, the higher the risk of complications, increased pain, and costlier procedures.",
+      "points": [
+        "A knocked-out tooth can only be saved within 30\u201360 minutes of the injury",
+        "Untreated infections can spread to the jaw, neck, and even the bloodstream",
+        "A cracked tooth left untreated often leads to extraction instead of a simple repair",
+        "Severe dental pain rarely resolves on its own \u2014 it signals a problem that is getting worse"
+      ]
+    },
+    "features": {
+      "title": "Emergency Conditions We Treat Immediately",
+      "items": [
+        {
+          "title": "Broken or Cracked Tooth",
+          "description": "Fast bonding, crowns, or emergency repair to save your damaged tooth and prevent further breakage."
+        },
+        {
+          "title": "Severe Toothache & Pain",
+          "description": "Rapid diagnosis and pain relief. We identify the root cause and provide immediate treatment to stop the pain."
+        },
+        {
+          "title": "Facial or Gum Swelling",
+          "description": "Emergency treatment for abscesses and infections before they spread. Includes drainage and antibiotics when needed."
+        },
+        {
+          "title": "Knocked-Out Tooth",
+          "description": "Time-critical reimplantation. Bring the tooth in milk or saliva and come immediately \u2014 we can often save it."
+        },
+        {
+          "title": "Lost Filling or Crown",
+          "description": "Same-day replacement of lost fillings and crowns to protect the exposed tooth from sensitivity and further decay."
+        },
+        {
+          "title": "Oral Bleeding & Trauma",
+          "description": "Immediate care for mouth injuries from accidents, sports, or falls. We stop the bleeding and repair the damage."
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Choose Our Emergency Clinic",
+      "points": [
+        {
+          "title": "Open 24 Hours, 7 Days a Week",
+          "description": "No waiting until morning. Our clinic is always open for emergencies \u2014 nights, weekends, and holidays included."
+        },
+        {
+          "title": "30-Minute Emergency Slots",
+          "description": "We keep dedicated emergency slots so you can be seen quickly. Most patients are treated within 30 minutes of arrival."
+        },
+        {
+          "title": "Walk-Ins Always Welcome",
+          "description": "No appointment needed for emergencies. Walk in or call ahead \u2014 either way, we will prioritize your care."
+        },
+        {
+          "title": "Experienced Emergency Dentist",
+          "description": "Dr. Motasem Al Basyouni has 4+ years of experience handling all types of dental emergencies with precision and care."
+        },
+        {
+          "title": "Affordable Emergency Care",
+          "description": "Transparent pricing with no surprise fees. We provide honest cost estimates before starting any emergency treatment."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Emergency Dental Care \u2014 Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Will the emergency treatment be painful?",
+          "answer": "No. We use modern local anesthesia to ensure you are completely comfortable during treatment. Our priority is to eliminate your pain, not add to it. Most patients report feeling immediate relief after their emergency visit."
+        },
+        {
+          "question": "How much does emergency dental treatment cost?",
+          "answer": "The cost depends on the type of emergency and treatment needed. Simple treatments like replacing a lost filling start from a low cost, while more complex procedures vary. We always provide a clear cost estimate before starting treatment \u2014 no hidden fees."
+        },
+        {
+          "question": "Can I walk in without an appointment?",
+          "answer": "Absolutely. Walk-ins are welcome 24/7 for dental emergencies. However, calling ahead at +962 79 680 5069 helps us prepare for your arrival so we can treat you even faster."
+        },
+        {
+          "question": "How long will I have to wait?",
+          "answer": "We maintain dedicated emergency time slots throughout the day and night. Most emergency patients are seen within 15\u201330 minutes of arrival. If you call ahead, we can often have everything ready for you."
+        },
+        {
+          "question": "What should I do while waiting to reach the clinic?",
+          "answer": "For a knocked-out tooth: place it in milk and come immediately. For pain: take over-the-counter pain relief and apply a cold compress. For bleeding: apply gentle pressure with clean gauze. For swelling: use a cold pack on the outside of your cheek. Then head to our clinic right away."
+        },
+        {
+          "question": "Is parking available near the clinic?",
+          "answer": "Yes, street parking is available near our clinic in Jabal Al-Taj, above Al-Hanayen Restaurant. The area has adequate parking, especially during evening and nighttime hours."
+        },
+        {
+          "question": "Will I need a follow-up visit after emergency treatment?",
+          "answer": "In many cases, yes. Emergency treatment focuses on stopping pain and preventing further damage. A follow-up visit allows us to complete any permanent restoration and ensure everything is healing properly. We will schedule this before you leave."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Don't Wait — Call Now for Immediate Emergency Care",
+      "subtitle": "Dr. Motasem's clinic is open 24/7 for dental emergencies",
+      "phoneLabel": "Call Now",
+      "whatsappLabel": "WhatsApp"
+    }
+  },
+  "LandingGeneral": {
+    "meta": {
+      "title": "General Dentist in Amman | Checkups & Cleanings | Dr. Motasem",
+      "description": "Comprehensive general dentistry in Jabal Al-Taj, Amman. Checkups, cleanings, fillings & preventive care with Dr. Motasem Al Basyouni. Book today."
+    },
+    "hero": {
+      "badge": "Preventive & Restorative Care",
+      "title": "Comprehensive Dental Care in Amman",
+      "subtitle": "Keep your teeth healthy for life with regular checkups, professional cleanings, and expert preventive care at Dr. Motasem Al Basyouni's clinic in Jabal Al-Taj.",
+      "cta": "Book Your Checkup",
+      "ctaSecondary": "Call +962 79 680 5069"
+    },
+    "problem": {
+      "title": "Small Problems Become Big Problems When Ignored",
+      "description": "Most serious dental conditions start as minor, painless issues. Without regular checkups, small cavities become root canals, and early gum disease leads to tooth loss.",
+      "points": [
+        "Cavities often have no symptoms until they reach the nerve \u2014 then you need a root canal",
+        "Gum disease is the leading cause of tooth loss in adults and develops silently",
+        "Tartar buildup cannot be removed by brushing alone and leads to decay and gum recession",
+        "Early detection of oral health issues saves you time, money, and discomfort"
+      ]
+    },
+    "features": {
+      "title": "Our General Dentistry Services",
+      "items": [
+        {
+          "title": "Comprehensive Dental Checkup",
+          "description": "Thorough examination of your teeth, gums, bite, and oral tissues. Includes digital imaging to detect hidden problems early."
+        },
+        {
+          "title": "Professional Teeth Cleaning",
+          "description": "Deep cleaning to remove plaque and tartar buildup that brushing misses. Polishing leaves your teeth smooth and bright."
+        },
+        {
+          "title": "Tooth-Colored Fillings",
+          "description": "Natural-looking composite fillings that match your tooth color. We remove decay and restore your tooth's shape and function."
+        },
+        {
+          "title": "Gum Disease Treatment",
+          "description": "Scaling, root planing, and ongoing care for gingivitis and periodontitis. We stop gum disease before it leads to tooth loss."
+        },
+        {
+          "title": "Preventive Sealants & Fluoride",
+          "description": "Protective coatings for cavity-prone teeth and fluoride treatments to strengthen enamel, especially beneficial for children."
+        },
+        {
+          "title": "Digital X-Rays & Diagnostics",
+          "description": "Low-radiation digital imaging for accurate diagnosis. We detect cavities, bone loss, and hidden infections before they become painful."
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Patients Trust Us for Their Dental Care",
+      "points": [
+        {
+          "title": "Thorough, Unhurried Appointments",
+          "description": "We take the time to examine every detail and explain our findings. You will never feel rushed through your visit."
+        },
+        {
+          "title": "Modern Technology & Equipment",
+          "description": "Digital X-rays, advanced diagnostic tools, and the latest treatment materials for accurate, comfortable care."
+        },
+        {
+          "title": "Preventive-First Approach",
+          "description": "We focus on keeping your teeth healthy rather than waiting for problems. Prevention saves you time, pain, and money."
+        },
+        {
+          "title": "Personalized Treatment Plans",
+          "description": "Every patient receives a customized care plan based on their specific needs, goals, and budget. No one-size-fits-all treatments."
+        },
+        {
+          "title": "Convenient Location & Hours",
+          "description": "Located in Jabal Al-Taj, Amman with flexible scheduling including evening appointments. Open 24/7 for emergencies."
+        }
+      ]
+    },
+    "faq": {
+      "title": "General Dentistry \u2014 Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How often should I visit the dentist?",
+          "answer": "We recommend a checkup and professional cleaning every 6 months. This schedule allows us to catch problems early and keep your teeth and gums healthy. Patients with gum disease or other conditions may need more frequent visits."
+        },
+        {
+          "question": "How much does a dental checkup cost?",
+          "answer": "Our checkup and cleaning services are competitively priced. We provide a clear breakdown of costs before any treatment. Contact us at +962 79 680 5069 for current pricing and any available offers."
+        },
+        {
+          "question": "What happens during a dental checkup?",
+          "answer": "We examine your teeth, gums, and mouth for signs of decay, gum disease, and other issues. Digital X-rays may be taken to check for hidden problems. We then discuss our findings with you and recommend any needed treatment."
+        },
+        {
+          "question": "Do you accept dental insurance?",
+          "answer": "We work with several insurance providers. Please contact our clinic with your insurance details and we will confirm your coverage before your appointment."
+        },
+        {
+          "question": "Do you treat children?",
+          "answer": "Yes, we welcome patients of all ages, including children. We provide gentle, kid-friendly dental care including checkups, cleanings, fluoride treatments, and sealants. We recommend bringing children for their first visit by age one or when their first tooth appears."
+        },
+        {
+          "question": "Is teeth cleaning painful?",
+          "answer": "Professional cleaning is generally painless. You may feel mild sensitivity in certain areas, especially if there is significant tartar buildup. We use gentle techniques and can apply numbing gel if needed to ensure your comfort."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Don't Wait — Book Your Checkup Today",
+      "subtitle": "Contact us for a comprehensive dental examination",
+      "phoneLabel": "Call Now",
+      "whatsappLabel": "WhatsApp"
+    }
+  },
+  "LandingCosmetic": {
+    "meta": {
+      "title": "Cosmetic Dentist in Amman | Veneers & Whitening | Dr. Motasem",
+      "description": "Transform your smile with cosmetic dentistry in Amman. Teeth whitening, porcelain veneers & smile makeovers by Dr. Motasem Al Basyouni. Book a consultation."
+    },
+    "hero": {
+      "badge": "Smile Makeover Specialists",
+      "title": "Transform Your Smile in Amman",
+      "subtitle": "Get the confident, radiant smile you have always wanted. Dr. Motasem Al Basyouni combines artistry with advanced dental techniques to deliver natural-looking results you will love.",
+      "cta": "Book Your Smile Consultation",
+      "ctaSecondary": "View Before & After Gallery"
+    },
+    "problem": {
+      "title": "Your Smile Affects More Than Your Appearance",
+      "description": "Stained, chipped, or uneven teeth do more than hurt your confidence. Studies show that an attractive smile impacts first impressions, career opportunities, and social interactions.",
+      "points": [
+        "Discolored or yellowed teeth make you look older and less healthy than you are",
+        "Hiding your smile in photos and conversations holds you back socially and professionally",
+        "Over-the-counter whitening products often deliver disappointing or uneven results",
+        "Putting off cosmetic treatment means missing out on the confidence boost you deserve"
+      ]
+    },
+    "features": {
+      "title": "Our Cosmetic Dentistry Services",
+      "items": [
+        {
+          "title": "Professional Teeth Whitening",
+          "description": "In-office whitening that delivers dramatic results in a single visit. Safely lightens your teeth by several shades for a brilliantly bright smile."
+        },
+        {
+          "title": "Porcelain Veneers",
+          "description": "Ultra-thin, custom-crafted shells that cover the front surface of your teeth. Perfect for correcting chips, gaps, stains, and uneven teeth in just two visits."
+        },
+        {
+          "title": "Complete Smile Design",
+          "description": "A comprehensive approach that considers your facial features, lip line, and personal goals to create a harmonious, natural-looking smile transformation."
+        },
+        {
+          "title": "Gum Contouring",
+          "description": "Reshape your gumline to correct a gummy smile or uneven gum levels. Creates the ideal frame for your teeth and a more balanced appearance."
+        },
+        {
+          "title": "Dental Bonding",
+          "description": "Quick, affordable repair for chipped, cracked, or slightly misaligned teeth using tooth-colored composite resin. Often completed in a single visit."
+        },
+        {
+          "title": "Smile Makeover Packages",
+          "description": "Combine multiple cosmetic treatments into one personalized plan. We design your ideal smile and execute it step by step for stunning, lasting results."
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Choose Us for Cosmetic Dentistry",
+      "points": [
+        {
+          "title": "Natural-Looking Results",
+          "description": "We specialize in cosmetic work that enhances your smile while looking completely natural. No one will know you had dental work \u2014 they will just notice your beautiful smile."
+        },
+        {
+          "title": "Digital Smile Preview",
+          "description": "See your expected results before treatment begins. We use digital planning to show you what your new smile will look like so there are no surprises."
+        },
+        {
+          "title": "Restorative Dentistry Expertise",
+          "description": "As a Resident in Restorative Dentistry, Dr. Motasem brings specialized training in achieving both functional and aesthetic excellence."
+        },
+        {
+          "title": "Premium Materials",
+          "description": "We use only the highest quality porcelain, composite, and whitening materials for results that look great and last for years."
+        },
+        {
+          "title": "Before & After Portfolio",
+          "description": "Browse our gallery of real patient transformations. Our results speak for themselves and give you confidence in what we can achieve for your smile."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Cosmetic Dentistry \u2014 Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How long do cosmetic dental treatments take?",
+          "answer": "It depends on the treatment. Professional whitening takes about one hour. Dental bonding is usually done in a single visit. Veneers typically require two visits over one to two weeks. A full smile makeover may take several weeks depending on the treatments involved."
+        },
+        {
+          "question": "How long do veneers last?",
+          "answer": "High-quality porcelain veneers typically last 10 to 15 years or longer with proper care. Composite veneers last 5 to 7 years. We use premium materials and precise techniques to maximize the longevity of your veneers."
+        },
+        {
+          "question": "Is cosmetic dental treatment painful?",
+          "answer": "Most cosmetic treatments involve minimal to no discomfort. Whitening may cause temporary sensitivity. For veneers and bonding, we use local anesthesia to ensure you feel nothing during the procedure. Post-treatment sensitivity is mild and short-lived."
+        },
+        {
+          "question": "How much does cosmetic dentistry cost?",
+          "answer": "Costs vary based on the treatment and complexity. We offer consultations where we assess your needs and provide a detailed cost breakdown. We also offer payment plans to make your dream smile achievable within your budget."
+        },
+        {
+          "question": "Will cosmetic dental work look natural?",
+          "answer": "Absolutely. Achieving a natural appearance is our top priority. We carefully match the color, shape, and translucency of your natural teeth. Dr. Motasem designs each case individually to complement your unique facial features."
+        },
+        {
+          "question": "Can I see what my results will look like before treatment?",
+          "answer": "Yes. We offer digital smile design consultations where we can show you a preview of your expected results. This helps you make informed decisions and ensures you are happy with the planned outcome before we begin."
+        },
+        {
+          "question": "Is teeth whitening safe for my enamel?",
+          "answer": "Yes, professional teeth whitening supervised by a dentist is completely safe for your enamel. We use clinically tested products at the right concentration and monitor the process to protect your teeth while delivering maximum results."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready for Your Dream Smile?",
+      "subtitle": "Book a cosmetic consultation with Dr. Motasem today",
+      "phoneLabel": "Call Now",
+      "whatsappLabel": "WhatsApp"
+    }
+  },
+  "LandingImplants": {
+    "meta": {
+      "title": "Dental Implants in Amman | Permanent Tooth Replacement | Dr. Motasem",
+      "description": "Get permanent dental implants in Amman with Dr. Motasem Al Basyouni. Natural-looking tooth replacement, advanced techniques & high success rates. Book now."
+    },
+    "hero": {
+      "badge": "Advanced Implant Solutions",
+      "title": "Permanent Tooth Replacement in Amman",
+      "subtitle": "Replace missing teeth with dental implants that look, feel, and function like natural teeth. Dr. Motasem Al Basyouni provides expert implant placement using advanced techniques for lasting results.",
+      "cta": "Book Your Implant Consultation",
+      "ctaSecondary": "Call +962 79 680 5069"
+    },
+    "problem": {
+      "title": "Missing Teeth Affect More Than Your Smile",
+      "description": "A missing tooth is not just a cosmetic issue. It triggers a chain reaction of dental problems that worsen over time, affecting your health, confidence, and quality of life.",
+      "points": [
+        "Bone loss begins immediately after tooth loss and accelerates without an implant to stimulate the jaw",
+        "Adjacent teeth shift into the gap, causing misalignment, bite problems, and further tooth loss",
+        "Difficulty chewing leads to dietary changes and nutritional deficiencies over time",
+        "Traditional bridges require grinding down healthy neighboring teeth, weakening them permanently"
+      ]
+    },
+    "features": {
+      "title": "Our Dental Implant Solutions",
+      "items": [
+        {
+          "title": "Single Tooth Implants",
+          "description": "Replace one missing tooth with a titanium implant and custom crown that matches your natural teeth perfectly. No effect on neighboring teeth."
+        },
+        {
+          "title": "Immediate Implants",
+          "description": "In qualifying cases, we place the implant immediately after extraction \u2014 reducing treatment time, visits, and healing periods significantly."
+        },
+        {
+          "title": "Bone Grafting",
+          "description": "If you have been told you lack sufficient bone for implants, our bone grafting procedures can rebuild the foundation needed for successful implant placement."
+        },
+        {
+          "title": "Implant-Supported Crowns",
+          "description": "Custom-crafted porcelain crowns mounted on implants that are indistinguishable from natural teeth in appearance and function."
+        },
+        {
+          "title": "Multiple Tooth Implants",
+          "description": "Replace several missing teeth with implant-supported bridges. Fewer implants needed than replacing each tooth individually, making it cost-effective."
+        },
+        {
+          "title": "Implant Consultation & Planning",
+          "description": "Comprehensive assessment including digital imaging and 3D planning to determine the optimal implant placement for your specific case."
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Choose Us for Dental Implants",
+      "points": [
+        {
+          "title": "High Success Rate",
+          "description": "Our meticulous surgical protocols and premium implant systems deliver success rates exceeding 95%, giving you confidence in your investment."
+        },
+        {
+          "title": "Advanced 3D Planning",
+          "description": "We use digital imaging and 3D treatment planning to determine the precise angle, depth, and position for optimal implant placement."
+        },
+        {
+          "title": "Premium Implant Systems",
+          "description": "We use only internationally recognized, clinically proven implant brands with extensive research backing and long-term performance data."
+        },
+        {
+          "title": "Restorative Dentistry Specialist",
+          "description": "As a Resident in Restorative Dentistry, Dr. Motasem has specialized training in implant-supported restorations for both function and aesthetics."
+        },
+        {
+          "title": "Complete Care Under One Roof",
+          "description": "From consultation and planning through surgery, restoration, and follow-up \u2014 your entire implant journey is managed at our Jabal Al-Taj clinic."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Dental Implants \u2014 Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How long do dental implants last?",
+          "answer": "Dental implants are designed to be a permanent solution. The titanium implant itself can last a lifetime with proper care. The crown on top typically lasts 10 to 15 years before it may need replacement. Regular checkups and good oral hygiene are key to longevity."
+        },
+        {
+          "question": "Is the implant procedure painful?",
+          "answer": "The procedure is performed under local anesthesia, so you feel no pain during placement. Most patients report that the discomfort afterward is less than they expected \u2014 comparable to having a tooth extracted. We prescribe appropriate pain management for a comfortable recovery."
+        },
+        {
+          "question": "Am I a candidate for dental implants?",
+          "answer": "Most adults with missing teeth are candidates for implants. Key factors include having adequate jawbone density, healthy gums, and good overall health. Even if you have bone loss, bone grafting can make implants possible. A consultation with Dr. Motasem will determine your eligibility."
+        },
+        {
+          "question": "How long does the healing process take?",
+          "answer": "The implant needs 3 to 6 months to fuse with the jawbone (osseointegration). During this time, you will have a temporary restoration so you are never without a tooth. Once healed, we place the permanent crown. With immediate implants, the timeline can be shorter."
+        },
+        {
+          "question": "How much do dental implants cost in Amman?",
+          "answer": "The cost varies based on the number of implants, whether bone grafting is needed, and the type of restoration. We provide a detailed cost breakdown during your consultation. Implants are a long-term investment that often proves more economical than repeatedly replacing bridges or dentures."
+        },
+        {
+          "question": "What is the success rate of dental implants?",
+          "answer": "Dental implants have one of the highest success rates in dentistry, typically exceeding 95%. Success depends on proper placement, adequate bone support, and good oral hygiene after the procedure. Our careful planning and surgical protocols maximize your chances of success."
+        },
+        {
+          "question": "Can I get implants if I have bone loss?",
+          "answer": "Yes, in many cases. Bone grafting procedures can rebuild the jawbone to create a solid foundation for implants. Dr. Motasem will assess your bone density during consultation and recommend the best approach for your situation."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Start Your Implant Journey Today",
+      "subtitle": "Book a free implant consultation now",
+      "phoneLabel": "Call Now",
+      "whatsappLabel": "WhatsApp"
+    }
+  },
+  "LandingOrthodontics": {
+    "meta": {
+      "title": "Orthodontist in Amman | Braces & Clear Aligners | Dr. Motasem",
+      "description": "Straighten your teeth in Amman with braces or clear aligners. Dr. Motasem Al Basyouni offers modern orthodontic solutions for all ages. Book a consultation."
+    },
+    "hero": {
+      "badge": "Modern Orthodontic Solutions",
+      "title": "Straight Teeth & Perfect Alignment in Amman",
+      "subtitle": "Whether you prefer traditional braces or invisible aligners, Dr. Motasem Al Basyouni offers proven orthodontic solutions for beautifully aligned teeth and a confident smile.",
+      "cta": "Book Your Orthodontic Consultation",
+      "ctaSecondary": "Explore Treatment Options"
+    },
+    "problem": {
+      "title": "Crooked Teeth Are More Than a Cosmetic Issue",
+      "description": "Misaligned teeth create problems that go beyond appearance. They affect your bite, your oral health, and your daily comfort in ways that worsen over time.",
+      "points": [
+        "Crowded teeth are harder to clean, leading to more cavities and gum disease",
+        "A misaligned bite causes uneven wear, jaw pain, and headaches",
+        "Gaps between teeth allow food to pack in, irritating gums and causing decay",
+        "Self-consciousness about crooked teeth holds people back from smiling freely"
+      ]
+    },
+    "features": {
+      "title": "Our Orthodontic Treatment Options",
+      "items": [
+        {
+          "title": "Metal Braces",
+          "description": "Tried-and-true traditional braces that effectively treat even complex alignment issues. Modern brackets are smaller and more comfortable than ever before."
+        },
+        {
+          "title": "Clear Aligners",
+          "description": "Nearly invisible removable aligners that straighten your teeth discreetly. Eat what you want, brush normally, and smile confidently throughout treatment."
+        },
+        {
+          "title": "Retainers & Maintenance",
+          "description": "Custom retainers to maintain your perfect alignment after treatment. We provide long-term retention plans to protect your investment."
+        },
+        {
+          "title": "Pediatric Orthodontics",
+          "description": "Early intervention orthodontics for children to guide jaw growth and prevent more serious issues later. The ideal age for a first evaluation is 7."
+        },
+        {
+          "title": "Ceramic Braces",
+          "description": "Tooth-colored brackets that blend with your natural teeth. The effectiveness of traditional braces with a more discreet, aesthetic appearance."
+        },
+        {
+          "title": "Bite Correction",
+          "description": "Treatment for overbites, underbites, crossbites, and open bites. Proper bite alignment improves function, reduces jaw pain, and prevents future wear."
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Choose Us for Orthodontic Treatment",
+      "points": [
+        {
+          "title": "Multiple Treatment Options",
+          "description": "We offer braces, clear aligners, and ceramic options so you can choose the treatment that best fits your lifestyle, budget, and aesthetic preferences."
+        },
+        {
+          "title": "Personalized Treatment Plans",
+          "description": "Every orthodontic case is unique. We create a customized plan based on digital models of your teeth to achieve the most efficient path to straight teeth."
+        },
+        {
+          "title": "All Ages Welcome",
+          "description": "Orthodontic treatment is not just for teenagers. We treat patients of all ages, from children needing early intervention to adults seeking a straighter smile."
+        },
+        {
+          "title": "Comfortable, Modern Techniques",
+          "description": "We use the latest orthodontic technology for gentler forces, shorter appointments, and faster results compared to older methods."
+        },
+        {
+          "title": "Flexible Payment Plans",
+          "description": "We offer convenient payment options to spread the cost of treatment over time, making straight teeth accessible and affordable."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Orthodontics \u2014 Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How long does orthodontic treatment take?",
+          "answer": "Treatment duration varies based on the complexity of your case. Minor alignment issues may take 6 to 12 months. Moderate cases typically require 12 to 18 months. Complex cases can take 18 to 24 months. We provide an estimated timeline during your consultation."
+        },
+        {
+          "question": "What is the difference between clear aligners and traditional braces?",
+          "answer": "Clear aligners are removable, nearly invisible trays that are changed every 1 to 2 weeks. Braces are fixed brackets and wires adjusted periodically. Aligners offer more convenience and aesthetics, while braces are often better for complex cases. We will recommend the best option for your needs."
+        },
+        {
+          "question": "Is there an age limit for orthodontic treatment?",
+          "answer": "There is no upper age limit for orthodontics. Adults of any age can benefit from orthodontic treatment. In fact, a growing number of our patients are adults. For children, we recommend an initial evaluation around age 7 to identify early intervention opportunities."
+        },
+        {
+          "question": "How much does orthodontic treatment cost?",
+          "answer": "The cost depends on the type of treatment and case complexity. We provide a detailed cost estimate during your consultation and offer flexible payment plans to make treatment affordable. Contact us at +962 79 680 5069 for more information."
+        },
+        {
+          "question": "How do I maintain my braces or aligners?",
+          "answer": "For braces: brush after every meal using a soft-bristle brush and floss threaders. Avoid hard and sticky foods. For aligners: clean them daily with lukewarm water and a soft brush, wear them 20 to 22 hours per day, and remove them only for eating and brushing."
+        },
+        {
+          "question": "Do braces or aligners hurt?",
+          "answer": "You may experience mild discomfort or pressure for a few days after braces are placed or adjusted, and when you switch to new aligner trays. This is normal and means the treatment is working. Over-the-counter pain relief and orthodontic wax help manage any discomfort."
+        },
+        {
+          "question": "Will I need to wear a retainer after treatment?",
+          "answer": "Yes, retainers are essential to maintain your results. After active treatment, your teeth need time to stabilize in their new positions. We typically recommend wearing a retainer full-time initially, then transitioning to nighttime-only wear for long-term maintenance."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Take the First Step to Straighter Teeth",
+      "subtitle": "Book your orthodontic consultation today",
+      "phoneLabel": "Call Now",
+      "whatsappLabel": "WhatsApp"
+    }
+  },
+  "LandingRootCanal": {
+    "meta": {
+      "title": "Root Canal Treatment in Amman | Pain-Free | Dr. Motasem",
+      "description": "Pain-free root canal treatment in Amman. Dr. Motasem Al Basyouni saves your natural teeth with modern techniques and gentle care. Book your appointment today."
+    },
+    "hero": {
+      "badge": "Save Your Natural Tooth",
+      "title": "Pain-Free Root Canal Treatment in Amman",
+      "subtitle": "Modern root canal therapy is nothing like its reputation. Dr. Motasem Al Basyouni uses advanced techniques and effective anesthesia to save your natural tooth comfortably and painlessly.",
+      "cta": "Book Your Appointment",
+      "ctaSecondary": "Call +962 79 680 5069"
+    },
+    "problem": {
+      "title": "Ignoring an Infected Tooth Makes Everything Worse",
+      "description": "A tooth that needs a root canal will not heal on its own. The infection inside the tooth will spread, the pain will intensify, and delay only leads to more invasive and expensive treatment.",
+      "points": [
+        "Tooth infections can spread to the jawbone, nearby teeth, and even into the bloodstream",
+        "Persistent toothache that disrupts sleep, eating, and daily life will only get worse",
+        "Delaying treatment often means the tooth cannot be saved and must be extracted",
+        "An untreated abscess can cause dangerous facial swelling and systemic health complications"
+      ]
+    },
+    "features": {
+      "title": "Our Root Canal Treatment Services",
+      "items": [
+        {
+          "title": "Advanced Root Canal Therapy",
+          "description": "Precise removal of infected pulp tissue using modern instruments and techniques. We clean, shape, and seal the root canals to eliminate infection and save your tooth."
+        },
+        {
+          "title": "Root Canal Re-Treatment",
+          "description": "If a previous root canal has failed or the infection has returned, we can re-treat the tooth. We carefully remove the old filling, re-clean the canals, and seal them properly."
+        },
+        {
+          "title": "Post-Treatment Crowns",
+          "description": "After root canal therapy, we protect your treated tooth with a custom-crafted crown that restores its full strength, function, and natural appearance."
+        },
+        {
+          "title": "Pain Management & Sedation",
+          "description": "Effective local anesthesia ensures you feel nothing during the procedure. We also provide pain management protocols for a comfortable recovery afterward."
+        },
+        {
+          "title": "Emergency Root Canal",
+          "description": "Severe toothache that cannot wait? Our 24/7 availability means we can perform emergency root canals to relieve your pain immediately."
+        },
+        {
+          "title": "Digital Diagnosis",
+          "description": "Digital X-rays and advanced imaging to accurately diagnose the infection, map the root canals, and plan the most effective treatment approach."
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Choose Us for Root Canal Treatment",
+      "points": [
+        {
+          "title": "Truly Painless Procedure",
+          "description": "Our patients are consistently surprised by how comfortable the experience is. Modern anesthesia and gentle techniques mean the procedure feels similar to getting a filling."
+        },
+        {
+          "title": "Restorative Dentistry Specialist",
+          "description": "Dr. Motasem is a Resident in Restorative Dentistry with specialized training in endodontic procedures, ensuring precise and thorough treatment."
+        },
+        {
+          "title": "High Success Rate",
+          "description": "Our careful approach to cleaning, shaping, and sealing root canals delivers excellent long-term success, allowing most treated teeth to last a lifetime."
+        },
+        {
+          "title": "Save Your Natural Tooth",
+          "description": "Nothing beats a natural tooth. Root canal treatment preserves your original tooth structure, maintaining your natural bite and eliminating the need for implants or bridges."
+        },
+        {
+          "title": "Same-Day Emergency Treatment",
+          "description": "Suffering from severe tooth pain? We offer same-day emergency root canal treatment 24/7 to relieve your pain and start saving your tooth immediately."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Root Canal Treatment \u2014 Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does a root canal hurt?",
+          "answer": "No. This is the most common misconception about root canals. With modern anesthesia, you will not feel pain during the procedure. Most patients say it feels no different from getting a regular filling. In fact, the root canal relieves the pain you were already experiencing from the infection."
+        },
+        {
+          "question": "How long does a root canal take?",
+          "answer": "A straightforward root canal on a front tooth takes about 45 to 60 minutes. Back teeth with multiple roots may take 60 to 90 minutes. Complex cases or re-treatments may require a second visit. We work efficiently while being thorough to minimize your time in the chair."
+        },
+        {
+          "question": "What is the success rate of root canal treatment?",
+          "answer": "Root canal treatment has a success rate of approximately 90 to 95%. With proper restoration (a crown) and good oral hygiene, a root canal-treated tooth can last the rest of your life. Success depends on the extent of infection and the quality of the seal."
+        },
+        {
+          "question": "What are the alternatives to a root canal?",
+          "answer": "The only alternative to a root canal for an infected tooth is extraction. While extraction removes the problem, it creates new ones \u2014 bone loss, shifting teeth, and the need for an implant or bridge. A root canal saves your natural tooth and is almost always the better choice."
+        },
+        {
+          "question": "What is recovery like after a root canal?",
+          "answer": "Most patients return to normal activities the same day. You may experience mild soreness for a few days, manageable with over-the-counter pain relief. Avoid chewing on the treated tooth until the permanent crown is placed. Full recovery typically takes just a few days."
+        },
+        {
+          "question": "How much does a root canal cost?",
+          "answer": "The cost varies depending on which tooth is being treated and the complexity of the case. Front teeth are generally less expensive than molars with multiple roots. We provide a clear cost estimate before treatment begins. Contact us at +962 79 680 5069 for pricing details."
+        },
+        {
+          "question": "How do I know if I need a root canal?",
+          "answer": "Common signs include severe toothache, prolonged sensitivity to hot or cold, darkening of the tooth, swelling or tenderness in nearby gums, and a persistent pimple on the gum. If you experience any of these symptoms, schedule an appointment for evaluation as soon as possible."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Don't Let Tooth Pain Control Your Life",
+      "subtitle": "Book your root canal consultation today",
+      "phoneLabel": "Call Now",
+      "whatsappLabel": "WhatsApp"
+    }
+  },
+  "LandingExtractions": {
+    "meta": {
+      "title": "Tooth Extraction in Amman | Wisdom Teeth Removal | Dr. Motasem",
+      "description": "Safe, comfortable tooth extractions in Amman including wisdom teeth removal. Dr. Motasem Al Basyouni provides expert care with minimal downtime. Book now."
+    },
+    "hero": {
+      "badge": "Expert Extraction Care",
+      "title": "Safe & Comfortable Tooth Extraction in Amman",
+      "subtitle": "When a tooth needs to come out, trust Dr. Motasem Al Basyouni for a safe, gentle extraction with minimal discomfort and fast recovery. Wisdom teeth removal and immediate implant options available.",
+      "cta": "Book Your Consultation",
+      "ctaSecondary": "Call +962 79 680 5069"
+    },
+    "problem": {
+      "title": "A Problem Tooth Will Not Fix Itself",
+      "description": "Whether it is a wisdom tooth causing pain, a severely damaged tooth, or an infection that cannot be treated, delaying extraction only allows the problem to worsen and affect surrounding teeth.",
+      "points": [
+        "Impacted wisdom teeth can damage adjacent molars and cause recurring infections",
+        "A severely decayed tooth harbors bacteria that can spread to neighboring teeth and gums",
+        "Dental infections left untreated can cause serious facial swelling and systemic complications",
+        "Crowded teeth from unerupted wisdom teeth can undo previous orthodontic work"
+      ]
+    },
+    "features": {
+      "title": "Our Extraction Services",
+      "items": [
+        {
+          "title": "Simple Tooth Extraction",
+          "description": "For visible teeth that are damaged, decayed beyond repair, or need removal for orthodontic reasons. Quick procedure with fast recovery."
+        },
+        {
+          "title": "Surgical Extraction",
+          "description": "For teeth that are broken below the gumline or have complex root structures. We use minimally invasive surgical techniques for comfortable removal."
+        },
+        {
+          "title": "Wisdom Teeth Removal",
+          "description": "Expert removal of impacted, partially erupted, or problematic wisdom teeth. We handle all levels of complexity, from straightforward to fully impacted cases."
+        },
+        {
+          "title": "Immediate Implant Placement",
+          "description": "In qualifying cases, we can place a dental implant immediately after extraction \u2014 reducing your total treatment time and number of procedures."
+        },
+        {
+          "title": "Bone Preservation",
+          "description": "Socket preservation techniques to maintain bone volume after extraction, keeping your options open for future implant placement."
+        },
+        {
+          "title": "Emergency Extractions",
+          "description": "Severe infections, uncontrollable pain, or trauma may require urgent extraction. Our 24/7 availability means you do not have to wait in pain."
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Choose Us for Tooth Extraction",
+      "points": [
+        {
+          "title": "Gentle, Minimally Invasive Approach",
+          "description": "We use careful techniques that minimize tissue trauma, resulting in less swelling, less pain, and faster healing after your extraction."
+        },
+        {
+          "title": "Effective Pain Control",
+          "description": "Advanced local anesthesia ensures you feel nothing during the procedure. We also provide detailed aftercare instructions and pain management for a comfortable recovery."
+        },
+        {
+          "title": "Immediate Replacement Options",
+          "description": "We do not just remove teeth \u2014 we plan for the future. Same-day implant placement and bone preservation keep your options open for restoration."
+        },
+        {
+          "title": "24/7 Emergency Availability",
+          "description": "Dental emergencies requiring extraction do not wait for business hours. Our clinic is available around the clock for urgent cases."
+        },
+        {
+          "title": "Complete Aftercare Support",
+          "description": "We provide comprehensive post-extraction care instructions, follow-up appointments, and are always available by phone if you have concerns during recovery."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Tooth Extraction \u2014 Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does tooth extraction hurt?",
+          "answer": "No. You will receive effective local anesthesia that completely numbs the area before the procedure begins. You may feel pressure during the extraction, but not pain. After the numbness wears off, mild soreness is normal and easily managed with prescribed or over-the-counter pain relief."
+        },
+        {
+          "question": "How long is the recovery after a tooth extraction?",
+          "answer": "Simple extractions typically heal within 3 to 5 days. Surgical extractions and wisdom teeth removal may take 7 to 10 days for initial healing. Most patients return to normal activities within 1 to 2 days. We provide detailed aftercare instructions to ensure the fastest possible recovery."
+        },
+        {
+          "question": "When can I eat after a tooth extraction?",
+          "answer": "You can eat soft foods a few hours after the procedure once the numbness wears off. Stick to soft, cool foods like yogurt, mashed potatoes, and smoothies for the first 24 to 48 hours. Avoid hot foods, straws, and hard or crunchy foods for several days to protect the healing socket."
+        },
+        {
+          "question": "Do I need to have my wisdom teeth removed?",
+          "answer": "Not always. Wisdom teeth need removal when they are impacted, partially erupted, causing pain, damaging adjacent teeth, or contributing to infection or crowding. During your consultation, we will evaluate your wisdom teeth with X-rays and recommend removal only if it is necessary."
+        },
+        {
+          "question": "How much does a tooth extraction cost?",
+          "answer": "The cost varies based on the complexity of the extraction. Simple extractions cost less than surgical extractions or impacted wisdom teeth removal. We provide a clear cost estimate after examining your case. Contact us at +962 79 680 5069 for more information."
+        },
+        {
+          "question": "What complications should I watch for after extraction?",
+          "answer": "Contact us if you experience excessive bleeding that does not stop after 30 minutes of pressure, increasing pain after the third day, fever, pus or foul taste, or numbness that persists beyond 24 hours. These are uncommon but we are available 24/7 to address any concerns."
+        },
+        {
+          "question": "Can I get an implant after extraction?",
+          "answer": "Yes. In some cases, an implant can be placed immediately during the same visit. In other cases, we recommend waiting 3 to 6 months for the socket to heal before implant placement. We will discuss your replacement options and timeline during your consultation."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Safe, Professional Tooth Extraction",
+      "subtitle": "Book your extraction consultation today",
+      "phoneLabel": "Call Now",
+      "whatsappLabel": "WhatsApp"
+    }
   }
 }

@@ -126,6 +126,24 @@ export function generateBreadcrumbSchema(
 }
 
 /**
+ * Generate FAQPage JSON-LD schema for landing pages
+ */
+export function generateFAQSchema(items: { question: string; answer: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  };
+}
+
+/**
  * Generate WebSite JSON-LD schema
  */
 export function generateWebsiteSchema(locale: 'ar' | 'en') {
