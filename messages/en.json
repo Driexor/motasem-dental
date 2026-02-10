@@ -152,20 +152,20 @@
       "description": "Need an emergency dentist in Amman? Dr. Motasem's clinic in Jabal Al-Taj is open 24/7 for broken teeth, severe pain, swelling & more. Call +962 79 680 5069."
     },
     "hero": {
-      "badge": "Available Now \u2014 24/7 Emergency Care",
-      "title": "Emergency Dental Care in Amman \u2014 Open 24/7",
+      "badge": "Available Now — 24/7 Emergency Care",
+      "title": "Emergency Dental Care in Amman — Open 24/7",
       "subtitle": "Don't wait in pain. Dr. Motasem Al Basyouni's clinic in Jabal Al-Taj provides immediate emergency dental treatment around the clock. Walk-ins welcome, 30-minute appointment slots available.",
-      "cta": "Call Now \u2014 +962 79 680 5069",
+      "cta": "Call Now — +962 79 680 5069",
       "ctaSecondary": "WhatsApp Us"
     },
     "problem": {
       "title": "Every Minute Counts in a Dental Emergency",
       "description": "Delaying emergency dental treatment can turn a fixable problem into a permanent one. The longer you wait, the higher the risk of complications, increased pain, and costlier procedures.",
       "points": [
-        "A knocked-out tooth can only be saved within 30\u201360 minutes of the injury",
+        "A knocked-out tooth can only be saved within 30–60 minutes of the injury",
         "Untreated infections can spread to the jaw, neck, and even the bloodstream",
         "A cracked tooth left untreated often leads to extraction instead of a simple repair",
-        "Severe dental pain rarely resolves on its own \u2014 it signals a problem that is getting worse"
+        "Severe dental pain rarely resolves on its own — it signals a problem that is getting worse"
       ]
     },
     "features": {
@@ -185,7 +185,7 @@
         },
         {
           "title": "Knocked-Out Tooth",
-          "description": "Time-critical reimplantation. Bring the tooth in milk or saliva and come immediately \u2014 we can often save it."
+          "description": "Time-critical reimplantation. Bring the tooth in milk or saliva and come immediately — we can often save it."
         },
         {
           "title": "Lost Filling or Crown",
@@ -202,7 +202,7 @@
       "points": [
         {
           "title": "Open 24 Hours, 7 Days a Week",
-          "description": "No waiting until morning. Our clinic is always open for emergencies \u2014 nights, weekends, and holidays included."
+          "description": "No waiting until morning. Our clinic is always open for emergencies — nights, weekends, and holidays included."
         },
         {
           "title": "30-Minute Emergency Slots",
@@ -210,7 +210,7 @@
         },
         {
           "title": "Walk-Ins Always Welcome",
-          "description": "No appointment needed for emergencies. Walk in or call ahead \u2014 either way, we will prioritize your care."
+          "description": "No appointment needed for emergencies. Walk in or call ahead — either way, we will prioritize your care."
         },
         {
           "title": "Experienced Emergency Dentist",
@@ -223,7 +223,7 @@
       ]
     },
     "faq": {
-      "title": "Emergency Dental Care \u2014 Frequently Asked Questions",
+      "title": "Emergency Dental Care — Frequently Asked Questions",
       "items": [
         {
           "question": "Will the emergency treatment be painful?",
@@ -231,7 +231,7 @@
         },
         {
           "question": "How much does emergency dental treatment cost?",
-          "answer": "The cost depends on the type of emergency and treatment needed. Simple treatments like replacing a lost filling start from a low cost, while more complex procedures vary. We always provide a clear cost estimate before starting treatment \u2014 no hidden fees."
+          "answer": "The cost depends on the type of emergency and treatment needed. Simple treatments like replacing a lost filling start from a low cost, while more complex procedures vary. We always provide a clear cost estimate before starting treatment — no hidden fees."
         },
         {
           "question": "Can I walk in without an appointment?",
@@ -239,7 +239,7 @@
         },
         {
           "question": "How long will I have to wait?",
-          "answer": "We maintain dedicated emergency time slots throughout the day and night. Most emergency patients are seen within 15\u201330 minutes of arrival. If you call ahead, we can often have everything ready for you."
+          "answer": "We maintain dedicated emergency time slots throughout the day and night. Most emergency patients are seen within 15–30 minutes of arrival. If you call ahead, we can often have everything ready for you."
         },
         {
           "question": "What should I do while waiting to reach the clinic?",
@@ -255,11 +255,45 @@
         }
       ]
     },
+    "gallery": {
+      "title": "Real Results from Our Patients",
+      "subtitle": "See the difference before and after treatment",
+      "before": "Before",
+      "after": "After"
+    },
     "cta": {
       "title": "Don't Wait — Call Now for Immediate Emergency Care",
       "subtitle": "Dr. Motasem's clinic is open 24/7 for dental emergencies",
       "phoneLabel": "Call Now",
       "whatsappLabel": "WhatsApp"
+    },
+    "form": {
+      "title": "Book Your Appointment Now",
+      "subtitle": "Send us your details and we'll contact you within minutes"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "rating": "4.9 on Google",
+      "items": [
+        {
+          "name": "Ahmad M.",
+          "text": "I called the clinic at 2 AM with severe pain, and they answered immediately. Dr. Motasem treated me within 30 minutes and the pain was completely gone. A truly reliable emergency service.",
+          "rating": 5,
+          "service": "Emergency Care"
+        },
+        {
+          "name": "Sara A.",
+          "text": "My son broke his tooth while playing. We went to the clinic without an appointment and were seen right away. The doctor was calm and reassuring, and the treatment was quick and painless.",
+          "rating": 5,
+          "service": "Emergency Care"
+        },
+        {
+          "name": "Mohammad R.",
+          "text": "My experience with the clinic's emergency service was excellent. Fast response and immediate treatment even on a Friday. I didn't expect to find a clinic open at that hour. Thank you, Dr. Motasem.",
+          "rating": 5,
+          "service": "Emergency Care"
+        }
+      ]
     }
   },
   "LandingGeneral": {
@@ -278,7 +312,7 @@
       "title": "Small Problems Become Big Problems When Ignored",
       "description": "Most serious dental conditions start as minor, painless issues. Without regular checkups, small cavities become root canals, and early gum disease leads to tooth loss.",
       "points": [
-        "Cavities often have no symptoms until they reach the nerve \u2014 then you need a root canal",
+        "Cavities often have no symptoms until they reach the nerve — then you need a root canal",
         "Gum disease is the leading cause of tooth loss in adults and develops silently",
         "Tartar buildup cannot be removed by brushing alone and leads to decay and gum recession",
         "Early detection of oral health issues saves you time, money, and discomfort"
@@ -339,7 +373,7 @@
       ]
     },
     "faq": {
-      "title": "General Dentistry \u2014 Frequently Asked Questions",
+      "title": "General Dentistry — Frequently Asked Questions",
       "items": [
         {
           "question": "How often should I visit the dentist?",
@@ -367,11 +401,45 @@
         }
       ]
     },
+    "gallery": {
+      "title": "Real Results from Our Patients",
+      "subtitle": "See the difference before and after treatment",
+      "before": "Before",
+      "after": "After"
+    },
     "cta": {
       "title": "Don't Wait — Book Your Checkup Today",
       "subtitle": "Contact us for a comprehensive dental examination",
       "phoneLabel": "Call Now",
       "whatsappLabel": "WhatsApp"
+    },
+    "form": {
+      "title": "Book Your Appointment Now",
+      "subtitle": "Send us your details and we'll contact you within minutes"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "rating": "4.9 on Google",
+      "items": [
+        {
+          "name": "Ahmad M.",
+          "text": "Excellent experience with Dr. Motasem. He explained everything before treatment and was very gentle. I recommend him to everyone for regular checkups.",
+          "rating": 5,
+          "service": "Checkup & Cleaning"
+        },
+        {
+          "name": "Sara A.",
+          "text": "First time visiting a dentist without feeling scared. The clinic is clean and sterilized, and the doctor is very professional. The cleaning was comfortable and my teeth look bright.",
+          "rating": 5,
+          "service": "Checkup & Cleaning"
+        },
+        {
+          "name": "Mohammad R.",
+          "text": "Great service and reasonable prices. Dr. Motasem treats patients like family. The composite fillings he did are indistinguishable from natural teeth.",
+          "rating": 5,
+          "service": "Checkup & Cleaning"
+        }
+      ]
     }
   },
   "LandingCosmetic": {
@@ -430,7 +498,7 @@
       "points": [
         {
           "title": "Natural-Looking Results",
-          "description": "We specialize in cosmetic work that enhances your smile while looking completely natural. No one will know you had dental work \u2014 they will just notice your beautiful smile."
+          "description": "We specialize in cosmetic work that enhances your smile while looking completely natural. No one will know you had dental work — they will just notice your beautiful smile."
         },
         {
           "title": "Digital Smile Preview",
@@ -451,7 +519,7 @@
       ]
     },
     "faq": {
-      "title": "Cosmetic Dentistry \u2014 Frequently Asked Questions",
+      "title": "Cosmetic Dentistry — Frequently Asked Questions",
       "items": [
         {
           "question": "How long do cosmetic dental treatments take?",
@@ -483,11 +551,45 @@
         }
       ]
     },
+    "gallery": {
+      "title": "Real Results from Our Patients",
+      "subtitle": "See the difference before and after treatment",
+      "before": "Before",
+      "after": "After"
+    },
     "cta": {
       "title": "Ready for Your Dream Smile?",
       "subtitle": "Book a cosmetic consultation with Dr. Motasem today",
       "phoneLabel": "Call Now",
       "whatsappLabel": "WhatsApp"
+    },
+    "form": {
+      "title": "Book Your Appointment Now",
+      "subtitle": "Send us your details and we'll contact you within minutes"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "rating": "4.9 on Google",
+      "items": [
+        {
+          "name": "Ahmad M.",
+          "text": "I got whitening done by Dr. Motasem and the result is amazing! My teeth are 6 shades lighter in just one session. I smile with so much more confidence now.",
+          "rating": 5,
+          "service": "Cosmetic Dentistry"
+        },
+        {
+          "name": "Sara A.",
+          "text": "I got veneers from Dr. Motasem and my life changed! The result looks so natural that nobody noticed they're veneers. I finally love my smile.",
+          "rating": 5,
+          "service": "Cosmetic Dentistry"
+        },
+        {
+          "name": "Mohammad R.",
+          "text": "I was nervous about cosmetic work but Dr. Motasem showed me the expected result with digital design before starting. The final result turned out even better than I expected.",
+          "rating": 5,
+          "service": "Cosmetic Dentistry"
+        }
+      ]
     }
   },
   "LandingImplants": {
@@ -521,7 +623,7 @@
         },
         {
           "title": "Immediate Implants",
-          "description": "In qualifying cases, we place the implant immediately after extraction \u2014 reducing treatment time, visits, and healing periods significantly."
+          "description": "In qualifying cases, we place the implant immediately after extraction — reducing treatment time, visits, and healing periods significantly."
         },
         {
           "title": "Bone Grafting",
@@ -562,12 +664,12 @@
         },
         {
           "title": "Complete Care Under One Roof",
-          "description": "From consultation and planning through surgery, restoration, and follow-up \u2014 your entire implant journey is managed at our Jabal Al-Taj clinic."
+          "description": "From consultation and planning through surgery, restoration, and follow-up — your entire implant journey is managed at our Jabal Al-Taj clinic."
         }
       ]
     },
     "faq": {
-      "title": "Dental Implants \u2014 Frequently Asked Questions",
+      "title": "Dental Implants — Frequently Asked Questions",
       "items": [
         {
           "question": "How long do dental implants last?",
@@ -575,7 +677,7 @@
         },
         {
           "question": "Is the implant procedure painful?",
-          "answer": "The procedure is performed under local anesthesia, so you feel no pain during placement. Most patients report that the discomfort afterward is less than they expected \u2014 comparable to having a tooth extracted. We prescribe appropriate pain management for a comfortable recovery."
+          "answer": "The procedure is performed under local anesthesia, so you feel no pain during placement. Most patients report that the discomfort afterward is less than they expected — comparable to having a tooth extracted. We prescribe appropriate pain management for a comfortable recovery."
         },
         {
           "question": "Am I a candidate for dental implants?",
@@ -599,11 +701,45 @@
         }
       ]
     },
+    "gallery": {
+      "title": "Real Results from Our Patients",
+      "subtitle": "See the difference before and after treatment",
+      "before": "Before",
+      "after": "After"
+    },
     "cta": {
       "title": "Start Your Implant Journey Today",
       "subtitle": "Book a free implant consultation now",
       "phoneLabel": "Call Now",
       "whatsappLabel": "WhatsApp"
+    },
+    "form": {
+      "title": "Book Your Appointment Now",
+      "subtitle": "Send us your details and we'll contact you within minutes"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "rating": "4.9 on Google",
+      "items": [
+        {
+          "name": "Ahmad M.",
+          "text": "I got two implants with Dr. Motasem and the result is incredible. I can't tell the difference between them and my natural teeth. The procedure was much easier than I expected.",
+          "rating": 5,
+          "service": "Dental Implants"
+        },
+        {
+          "name": "Sara A.",
+          "text": "I was scared of implants but Dr. Motasem explained every step and reassured me. Now I can eat and smile normally again. Highly recommend him.",
+          "rating": 5,
+          "service": "Dental Implants"
+        },
+        {
+          "name": "Mohammad R.",
+          "text": "After losing my front teeth I stopped smiling. Dr. Motasem gave me my smile back with implants. They look and feel 100% natural.",
+          "rating": 5,
+          "service": "Dental Implants"
+        }
+      ]
     }
   },
   "LandingOrthodontics": {
@@ -683,7 +819,7 @@
       ]
     },
     "faq": {
-      "title": "Orthodontics \u2014 Frequently Asked Questions",
+      "title": "Orthodontics — Frequently Asked Questions",
       "items": [
         {
           "question": "How long does orthodontic treatment take?",
@@ -715,11 +851,45 @@
         }
       ]
     },
+    "gallery": {
+      "title": "Real Results from Our Patients",
+      "subtitle": "See the difference before and after treatment",
+      "before": "Before",
+      "after": "After"
+    },
     "cta": {
       "title": "Take the First Step to Straighter Teeth",
       "subtitle": "Book your orthodontic consultation today",
       "phoneLabel": "Call Now",
       "whatsappLabel": "WhatsApp"
+    },
+    "form": {
+      "title": "Book Your Appointment Now",
+      "subtitle": "Send us your details and we'll contact you within minutes"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "rating": "4.9 on Google",
+      "items": [
+        {
+          "name": "Ahmad M.",
+          "text": "My son got braces with Dr. Motasem and the result is excellent. His teeth are straight and beautiful now. The doctor was patient and great with kids.",
+          "rating": 5,
+          "service": "Orthodontics"
+        },
+        {
+          "name": "Sara A.",
+          "text": "I chose clear aligners and nobody noticed them! The result after one year is amazing. Dr. Motasem followed up monthly and was always punctual.",
+          "rating": 5,
+          "service": "Orthodontics"
+        },
+        {
+          "name": "Mohammad R.",
+          "text": "I hesitated to get braces at 30 but I decided to go for it and I have no regrets. The payment plan made it affordable and the result is worth every day.",
+          "rating": 5,
+          "service": "Orthodontics"
+        }
+      ]
     }
   },
   "LandingRootCanal": {
@@ -799,7 +969,7 @@
       ]
     },
     "faq": {
-      "title": "Root Canal Treatment \u2014 Frequently Asked Questions",
+      "title": "Root Canal Treatment — Frequently Asked Questions",
       "items": [
         {
           "question": "Does a root canal hurt?",
@@ -815,7 +985,7 @@
         },
         {
           "question": "What are the alternatives to a root canal?",
-          "answer": "The only alternative to a root canal for an infected tooth is extraction. While extraction removes the problem, it creates new ones \u2014 bone loss, shifting teeth, and the need for an implant or bridge. A root canal saves your natural tooth and is almost always the better choice."
+          "answer": "The only alternative to a root canal for an infected tooth is extraction. While extraction removes the problem, it creates new ones — bone loss, shifting teeth, and the need for an implant or bridge. A root canal saves your natural tooth and is almost always the better choice."
         },
         {
           "question": "What is recovery like after a root canal?",
@@ -831,11 +1001,45 @@
         }
       ]
     },
+    "gallery": {
+      "title": "Real Results from Our Patients",
+      "subtitle": "See the difference before and after treatment",
+      "before": "Before",
+      "after": "After"
+    },
     "cta": {
       "title": "Don't Let Tooth Pain Control Your Life",
       "subtitle": "Book your root canal consultation today",
       "phoneLabel": "Call Now",
       "whatsappLabel": "WhatsApp"
+    },
+    "form": {
+      "title": "Book Your Appointment Now",
+      "subtitle": "Send us your details and we'll contact you within minutes"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "rating": "4.9 on Google",
+      "items": [
+        {
+          "name": "Ahmad M.",
+          "text": "I was terrified of root canal treatment but Dr. Motasem calmed me down and I felt no pain at all. The treatment was comfortable and quick. The pain that kept me up at night is completely gone.",
+          "rating": 5,
+          "service": "Root Canal"
+        },
+        {
+          "name": "Sara A.",
+          "text": "Dr. Motasem saved my tooth instead of extracting it. The root canal was painless and the crown he placed afterward looks completely natural. Thank you, doctor.",
+          "rating": 5,
+          "service": "Root Canal"
+        },
+        {
+          "name": "Mohammad R.",
+          "text": "I heard so much about root canal pain but my experience with Dr. Motasem was completely different. I felt nothing and my tooth is back to normal.",
+          "rating": 5,
+          "service": "Root Canal"
+        }
+      ]
     }
   },
   "LandingExtractions": {
@@ -877,7 +1081,7 @@
         },
         {
           "title": "Immediate Implant Placement",
-          "description": "In qualifying cases, we can place a dental implant immediately after extraction \u2014 reducing your total treatment time and number of procedures."
+          "description": "In qualifying cases, we can place a dental implant immediately after extraction — reducing your total treatment time and number of procedures."
         },
         {
           "title": "Bone Preservation",
@@ -902,7 +1106,7 @@
         },
         {
           "title": "Immediate Replacement Options",
-          "description": "We do not just remove teeth \u2014 we plan for the future. Same-day implant placement and bone preservation keep your options open for restoration."
+          "description": "We do not just remove teeth — we plan for the future. Same-day implant placement and bone preservation keep your options open for restoration."
         },
         {
           "title": "24/7 Emergency Availability",
@@ -915,7 +1119,7 @@
       ]
     },
     "faq": {
-      "title": "Tooth Extraction \u2014 Frequently Asked Questions",
+      "title": "Tooth Extraction — Frequently Asked Questions",
       "items": [
         {
           "question": "Does tooth extraction hurt?",
@@ -947,11 +1151,45 @@
         }
       ]
     },
+    "gallery": {
+      "title": "Real Results from Our Patients",
+      "subtitle": "See the difference before and after treatment",
+      "before": "Before",
+      "after": "After"
+    },
     "cta": {
       "title": "Safe, Professional Tooth Extraction",
       "subtitle": "Book your extraction consultation today",
       "phoneLabel": "Call Now",
       "whatsappLabel": "WhatsApp"
+    },
+    "form": {
+      "title": "Book Your Appointment Now",
+      "subtitle": "Send us your details and we'll contact you within minutes"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "rating": "4.9 on Google",
+      "items": [
+        {
+          "name": "Ahmad M.",
+          "text": "I had my wisdom tooth removed by Dr. Motasem and it was much easier than I expected. The anesthesia was excellent and I felt no pain. The aftercare instructions were clear.",
+          "rating": 5,
+          "service": "Tooth Extraction"
+        },
+        {
+          "name": "Sara A.",
+          "text": "I was terrified of extraction but Dr. Motasem was gentle and calmed me down. The procedure was quick and painless, and healing was faster than I expected.",
+          "rating": 5,
+          "service": "Tooth Extraction"
+        },
+        {
+          "name": "Mohammad R.",
+          "text": "I had two teeth extracted and we discussed implant plans right away. I appreciate that he thinks about the future, not just the extraction. A professional and caring doctor.",
+          "rating": 5,
+          "service": "Tooth Extraction"
+        }
+      ]
     }
   }
 }

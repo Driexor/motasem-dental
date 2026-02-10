@@ -63,9 +63,17 @@ export default async function DentalExtractionsPage({
         title: t('whyUs.title'),
         points: t.raw('whyUs.points'),
       }}
+      testimonials={{
+        title: t('testimonials.title'),
+        items: t.raw('testimonials.items'),
+      }}
       faq={{
         title: t('faq.title'),
         items: t.raw('faq.items'),
+      }}
+      form={{
+        title: t('form.title'),
+        subtitle: t('form.subtitle'),
       }}
       ctaTitle={t('cta.title')}
       ctaSubtitle={t('cta.subtitle')}

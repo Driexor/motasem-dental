@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
-import { Phone, Mail, MapPin, Clock, MessageCircle, Navigation, AlertCircle } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, MessageCircle, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '@/lib/constants';
 import ContactForm from '@/components/contact-form';
 
@@ -66,7 +66,7 @@ export default async function ContactPage({
       icon: MapPin,
       label: t('address'),
       value: SITE_CONFIG.location.address[locale as 'ar' | 'en'],
-      href: '#map',
+      href: 'https://maps.app.goo.gl/nFtW4RPaV1ASGBh7A',
     },
   ];
 
@@ -179,27 +179,18 @@ export default async function ContactPage({
 
         {/* Map Section */}
         <div id="map" className="mt-12">
-          <div className="bg-[var(--surface-cream)] rounded-2xl overflow-hidden min-h-[300px]">
-            <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center">
-              <MapPin className="w-16 h-16 text-[var(--primary-300)] mb-4" />
-              <h3 className="text-xl font-bold text-[var(--text-primary)] mb-2">
-                {isRTL ? 'الموقع' : 'Location'}
-              </h3>
-              <p className="text-[var(--text-secondary)] mb-4">
-                {SITE_CONFIG.location.address[locale as 'ar' | 'en']}
-              </p>
-              <a
-                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                  'Dr. Motasem Dental Clinic Amman Jordan'
-                )}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[var(--primary-600)] hover:bg-[var(--primary-700)] text-white px-6 py-3 rounded-xl font-medium transition-colors"
-              >
-                <Navigation className="w-5 h-5" />
-                {t('getDirections')}
-              </a>
-            </div>
+          <div className="bg-[var(--surface-cream)] rounded-2xl overflow-hidden">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53105.910032364336!2d35.87618165029204!3d31.955456430924823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151b5f00783f16ab%3A0xf36644bf9ccb69bb!2z2LnZitin2K_YqSDYp9iz2YbYp9mGINin2YTYqtin2Kwg2K8g2YXYudiq2LXZhQ!5e0!3m2!1sen!2sae!4v1770745109004!5m2!1sen!2sae"
+              width="100%"
+              height="400"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title={isRTL ? 'موقع العيادة على الخريطة' : 'Clinic location on map'}
+              className="w-full"
+            />
           </div>
         </div>
       </div>

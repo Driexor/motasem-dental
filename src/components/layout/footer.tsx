@@ -71,7 +71,14 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3 text-gray-400 text-sm">
                 <MapPin className="w-4 h-4 text-[var(--primary-400)] mt-0.5" />
-                <span>{SITE_CONFIG.location.address[locale as 'ar' | 'en']}</span>
+                <a
+                  href="https://maps.app.goo.gl/nFtW4RPaV1ASGBh7A"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  {SITE_CONFIG.location.address[locale as 'ar' | 'en']}
+                </a>
               </li>
               {SITE_CONFIG.social.instagram && (
                 <li className="flex items-center gap-3 text-gray-400 text-sm">

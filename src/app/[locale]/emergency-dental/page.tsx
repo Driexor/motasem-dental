@@ -12,7 +12,8 @@ import {
 } from 'lucide-react';
 import { SITE_CONFIG } from '@/lib/constants';
 import { generateFAQSchema } from '@/lib/seo';
-import { FAQSection, TrustSection, LandingCTA } from '@/components/landing-pages';
+import { FAQSection, TrustSection, LandingCTA, BeforeAfterGallery, TestimonialsSection } from '@/components/landing-pages';
+import ContactForm from '@/components/contact-form';
 
 export async function generateMetadata({
   params,
@@ -43,6 +44,13 @@ const featureIcons = [AlertTriangle, Zap, Shield, Heart, Scissors, Droplets];
 
 const trustIcons = ['Clock', 'Shield', 'GraduationCap', 'Heart', 'Star'];
 
+const galleryCases = [
+  { before: '/images/gallery/case2-before.jpg', after: '/images/gallery/case2-after.jpg',
+    titleAr: 'ترميم الأسنان', titleEn: 'Dental Restoration' },
+  { before: '/images/gallery/case4-before.jpg', after: '/images/gallery/case4-after.jpg',
+    titleAr: 'علاج وترميم', titleEn: 'Treatment & Restoration' },
+];
+
 export default async function EmergencyDentalPage({
   params,
 }: {
@@ -68,6 +76,12 @@ export default async function EmergencyDentalPage({
   const faqItems = t.raw('faq.items') as {
     question: string;
     answer: string;
+  }[];
+  const testimonialItems = t.raw('testimonials.items') as {
+    name: string;
+    text: string;
+    rating: number;
+    service: string;
   }[];
 
   const faqSchema = generateFAQSchema(faqItems);
@@ -232,9 +246,48 @@ export default async function EmergencyDentalPage({
       </section>
 
       {/* ============================================ */}
+      {/* SECTION: TESTIMONIALS                        */}
+      {/* ============================================ */}
+      <TestimonialsSection title={t('testimonials.title')} items={testimonialItems} />
+
+      {/* ============================================ */}
+      {/* SECTION: BEFORE/AFTER GALLERY               */}
+      {/* ============================================ */}
+      <BeforeAfterGallery
+        title={t('gallery.title')}
+        subtitle={t('gallery.subtitle')}
+        cases={galleryCases.map(c => ({
+          before: c.before,
+          after: c.after,
+          title: locale === 'ar' ? c.titleAr : c.titleEn,
+        }))}
+        beforeLabel={t('gallery.before')}
+        afterLabel={t('gallery.after')}
+      />
+
+      {/* ============================================ */}
       {/* SECTION 5: FAQ                              */}
       {/* ============================================ */}
       <FAQSection title={t('faq.title')} items={faqItems} />
+
+      {/* ============================================ */}
+      {/* SECTION: APPOINTMENT FORM                   */}
+      {/* ============================================ */}
+      <section className="py-16 md:py-24 bg-[var(--surface-white)]">
+        <div className="container mx-auto px-4">
+          <div className="max-w-xl mx-auto">
+            <div className="text-center mb-8">
+              <h2 className="text-3xl md:text-4xl font-bold text-[var(--text-primary)] mb-4">
+                {t('form.title')}
+              </h2>
+              <p className="text-lg text-[var(--text-secondary)]">
+                {t('form.subtitle')}
+              </p>
+            </div>
+            <ContactForm />
+          </div>
+        </div>
+      </section>
 
       {/* ============================================ */}
       {/* SECTION 6: FINAL EMERGENCY CTA              */}

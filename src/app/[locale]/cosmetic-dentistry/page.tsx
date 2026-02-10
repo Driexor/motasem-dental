@@ -6,6 +6,13 @@ const NAMESPACE = 'LandingCosmetic';
 const SERVICE_IMAGE = '/images/services/cosmetic-dentistry.jpg';
 const SLUG = 'cosmetic-dentistry';
 
+const GALLERY_CASES = [
+  { before: '/images/gallery/case1-before.jpg', after: '/images/gallery/case1-after.jpg',
+    titleAr: 'تجميل الأسنان الأمامية', titleEn: 'Front Teeth Cosmetics' },
+  { before: '/images/gallery/case3-before.jpg', after: '/images/gallery/case3-after.jpg',
+    titleAr: 'تجميل الابتسامة', titleEn: 'Smile Makeover' },
+];
+
 export async function generateMetadata({
   params,
 }: {
@@ -59,13 +66,32 @@ export default async function CosmeticDentistryPage({
         title: t('features.title'),
         items: t.raw('features.items'),
       }}
+      gallery={{
+        title: t('gallery.title'),
+        subtitle: t('gallery.subtitle'),
+        beforeLabel: t('gallery.before'),
+        afterLabel: t('gallery.after'),
+        cases: GALLERY_CASES.map(c => ({
+          before: c.before,
+          after: c.after,
+          title: locale === 'ar' ? c.titleAr : c.titleEn,
+        })),
+      }}
       whyUs={{
         title: t('whyUs.title'),
         points: t.raw('whyUs.points'),
       }}
+      testimonials={{
+        title: t('testimonials.title'),
+        items: t.raw('testimonials.items'),
+      }}
       faq={{
         title: t('faq.title'),
         items: t.raw('faq.items'),
+      }}
+      form={{
+        title: t('form.title'),
+        subtitle: t('form.subtitle'),
       }}
       ctaTitle={t('cta.title')}
       ctaSubtitle={t('cta.subtitle')}

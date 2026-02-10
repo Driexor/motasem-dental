@@ -2,7 +2,8 @@ import Image from 'next/image';
 import { Phone, MessageCircle, Check, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '@/lib/constants';
 import { generateFAQSchema } from '@/lib/seo';
-import { FAQSection, TrustSection, LandingCTA } from '@/components/landing-pages';
+import { FAQSection, TrustSection, LandingCTA, BeforeAfterGallery, TestimonialsSection } from '@/components/landing-pages';
+import ContactForm from '@/components/contact-form';
 
 interface ServiceLandingProps {
   hero: {
@@ -22,13 +23,28 @@ interface ServiceLandingProps {
     title: string;
     items: { title: string; description: string }[];
   };
+  gallery?: {
+    title: string;
+    subtitle: string;
+    beforeLabel: string;
+    afterLabel: string;
+    cases: { before: string; after: string; title: string }[];
+  };
   whyUs: {
     title: string;
     points: { title: string; description: string }[];
   };
+  testimonials?: {
+    title: string;
+    items: { name: string; text: string; rating: number; service: string }[];
+  };
   faq: {
     title: string;
     items: { question: string; answer: string }[];
+  };
+  form?: {
+    title: string;
+    subtitle: string;
   };
   ctaTitle: string;
   ctaSubtitle: string;
@@ -40,8 +56,11 @@ export default function ServiceLandingPage({
   hero,
   problem,
   features,
+  gallery,
   whyUs,
+  testimonials,
   faq,
+  form,
   ctaTitle,
   ctaSubtitle,
   phoneLabel,
@@ -180,6 +199,17 @@ export default function ServiceLandingPage({
         </div>
       </section>
 
+      {/* ───────── BEFORE/AFTER GALLERY ───────── */}
+      {gallery && gallery.cases.length > 0 && (
+        <BeforeAfterGallery
+          title={gallery.title}
+          subtitle={gallery.subtitle}
+          cases={gallery.cases}
+          beforeLabel={gallery.beforeLabel}
+          afterLabel={gallery.afterLabel}
+        />
+      )}
+
       {/* ───────── WHY US (Trust Section) ───────── */}
       <section>
         <div className="text-center pt-16 md:pt-24 bg-[var(--surface-light)]">
@@ -190,8 +220,32 @@ export default function ServiceLandingPage({
         <TrustSection items={trustItems} />
       </section>
 
+      {/* ───────── TESTIMONIALS ───────── */}
+      {testimonials && testimonials.items.length > 0 && (
+        <TestimonialsSection title={testimonials.title} items={testimonials.items} />
+      )}
+
       {/* ───────── FAQ ───────── */}
       <FAQSection title={faq.title} items={faq.items} />
+
+      {/* ───────── APPOINTMENT FORM ───────── */}
+      {form && (
+        <section className="py-16 md:py-24 bg-[var(--surface-white)]">
+          <div className="container mx-auto px-4">
+            <div className="max-w-xl mx-auto">
+              <div className="text-center mb-8">
+                <h2 className="text-3xl md:text-4xl font-bold text-[var(--text-primary)] mb-4">
+                  {form.title}
+                </h2>
+                <p className="text-lg text-[var(--text-secondary)]">
+                  {form.subtitle}
+                </p>
+              </div>
+              <ContactForm />
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ───────── FINAL CTA ───────── */}
       <LandingCTA

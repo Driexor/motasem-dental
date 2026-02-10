@@ -30,6 +30,7 @@ export function generateLocalBusinessSchema(locale: 'ar' | 'en') {
       latitude: 31.9539,
       longitude: 35.9106,
     },
+    hasMap: 'https://maps.app.goo.gl/nFtW4RPaV1ASGBh7A',
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
