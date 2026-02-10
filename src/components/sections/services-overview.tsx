@@ -16,36 +16,42 @@ import {
 const services = [
   {
     id: 'general-dentistry',
+    slug: 'general-dentistry',
     icon: Stethoscope,
     titleKey: 'generalDentistry',
     descKey: 'generalDentistryDesc',
   },
   {
     id: 'cosmetic-dentistry',
+    slug: 'cosmetic-dentistry',
     icon: Sparkles,
     titleKey: 'cosmeticDentistry',
     descKey: 'cosmeticDentistryDesc',
   },
   {
     id: 'dental-implants',
+    slug: 'dental-implants',
     icon: CircleDot,
     titleKey: 'dentalImplants',
     descKey: 'dentalImplantsDesc',
   },
   {
     id: 'orthodontics',
+    slug: 'orthodontics',
     icon: AlignCenter,
     titleKey: 'orthodontics',
     descKey: 'orthodonticsDesc',
   },
   {
     id: 'root-canal',
+    slug: 'root-canal-treatment',
     icon: Target,
     titleKey: 'rootCanal',
     descKey: 'rootCanalDesc',
   },
   {
     id: 'extractions',
+    slug: 'dental-extractions',
     icon: Minus,
     titleKey: 'extractions',
     descKey: 'extractionsDesc',
@@ -90,7 +96,7 @@ export default function ServicesOverview() {
                   {t(service.descKey)}
                 </p>
                 <Link
-                  href={`/${locale}/services#${service.id}`}
+                  href={`/${locale}/${service.slug}`}
                   className="inline-flex items-center gap-2 text-[var(--primary-600)] hover:text-[var(--primary-700)] font-medium text-sm transition-colors"
                 >
                   {isRTL ? 'اعرف المزيد' : 'Learn more'}

@@ -1,8 +1,18 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
-import { Check } from 'lucide-react';
+import { Check, ArrowLeft, ArrowRight } from 'lucide-react';
 import EmergencyServices from '@/components/sections/emergency-services';
+
+const SERVICE_SLUGS: Record<string, string> = {
+  'general-dentistry': 'general-dentistry',
+  'cosmetic-dentistry': 'cosmetic-dentistry',
+  'dental-implants': 'dental-implants',
+  'orthodontics': 'orthodontics',
+  'root-canal': 'root-canal-treatment',
+  'extractions': 'dental-extractions',
+};
 
 const services = [
   {
@@ -136,7 +146,7 @@ export default async function ServicesPage({
                   <p className="text-lg text-[var(--text-secondary)] mb-6">
                     {t(service.descKey)}
                   </p>
-                  <ul className="grid grid-cols-2 gap-3">
+                  <ul className="grid grid-cols-2 gap-3 mb-6">
                     {features.map((feature, i) => (
                       <li key={i} className="flex items-center gap-2">
                         <Check className="w-5 h-5 text-[var(--primary-500)] flex-shrink-0" />
@@ -144,19 +154,28 @@ export default async function ServicesPage({
                       </li>
                     ))}
                   </ul>
+                  <Link
+                    href={`/${locale}/${SERVICE_SLUGS[service.id]}`}
+                    className="inline-flex items-center gap-2 bg-[var(--primary-500)] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[var(--primary-600)] transition-colors"
+                  >
+                    {t('learnMore')}
+                    {isRTL ? <ArrowLeft className="w-4 h-4" /> : <ArrowRight className="w-4 h-4" />}
+                  </Link>
                 </div>
 
                 {/* Image */}
                 <div className={`${!isEven ? 'lg:order-1' : ''}`}>
-                  <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-lg">
-                    <Image
-                      src={service.image}
-                      alt={t(service.titleKey)}
-                      fill
-                      className="object-cover"
-                      sizes="(max-width: 1024px) 100vw, 50vw"
-                    />
-                  </div>
+                  <Link href={`/${locale}/${SERVICE_SLUGS[service.id]}`}>
+                    <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-lg group">
+                      <Image
+                        src={service.image}
+                        alt={t(service.titleKey)}
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        sizes="(max-width: 1024px) 100vw, 50vw"
+                      />
+                    </div>
+                  </Link>
                 </div>
               </div>
             );
