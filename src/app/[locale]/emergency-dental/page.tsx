@@ -246,6 +246,22 @@ export default async function EmergencyDentalPage({
       </section>
 
       {/* ============================================ */}
+      {/* SECTION: PRICING INDICATOR                   */}
+      {/* ============================================ */}
+      <section className="py-12 sm:py-16">
+        <div className="mx-auto max-w-3xl px-4 text-center">
+          <div className="rounded-2xl bg-gradient-to-br from-red-50 to-orange-50 border border-red-200 p-8 sm:p-10">
+            <span className="inline-block rounded-full bg-red-600 px-4 py-1.5 text-sm font-bold text-white mb-4">
+              {t('pricing.badge')}
+            </span>
+            <p className="text-lg text-[var(--text-secondary)]">
+              {t('pricing.description')}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================ */}
       {/* SECTION: TESTIMONIALS                        */}
       {/* ============================================ */}
       <TestimonialsSection title={t('testimonials.title')} items={testimonialItems} />

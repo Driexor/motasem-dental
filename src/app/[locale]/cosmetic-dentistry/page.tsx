@@ -81,6 +81,10 @@ export default async function CosmeticDentistryPage({
         title: t('whyUs.title'),
         points: t.raw('whyUs.points'),
       }}
+      pricing={{
+        badge: t('pricing.badge'),
+        description: t('pricing.description'),
+      }}
       testimonials={{
         title: t('testimonials.title'),
         items: t.raw('testimonials.items'),

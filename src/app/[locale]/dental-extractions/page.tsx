@@ -6,6 +6,13 @@ const NAMESPACE = 'LandingExtractions';
 const SERVICE_IMAGE = '/images/services/extractions.jpg';
 const SLUG = 'dental-extractions';
 
+const GALLERY_CASES = [
+  { before: '/images/gallery/case2-before.jpg', after: '/images/gallery/case2-after.jpg',
+    titleAr: 'ترميم الأسنان', titleEn: 'Dental Restoration' },
+  { before: '/images/gallery/case4-before.jpg', after: '/images/gallery/case4-after.jpg',
+    titleAr: 'علاج وترميم', titleEn: 'Treatment & Restoration' },
+];
+
 export async function generateMetadata({
   params,
 }: {
@@ -59,9 +66,24 @@ export default async function DentalExtractionsPage({
         title: t('features.title'),
         items: t.raw('features.items'),
       }}
+      gallery={{
+        title: t('gallery.title'),
+        subtitle: t('gallery.subtitle'),
+        beforeLabel: t('gallery.before'),
+        afterLabel: t('gallery.after'),
+        cases: GALLERY_CASES.map(c => ({
+          before: c.before,
+          after: c.after,
+          title: locale === 'ar' ? c.titleAr : c.titleEn,
+        })),
+      }}
       whyUs={{
         title: t('whyUs.title'),
         points: t.raw('whyUs.points'),
+      }}
+      pricing={{
+        badge: t('pricing.badge'),
+        description: t('pricing.description'),
       }}
       testimonials={{
         title: t('testimonials.title'),

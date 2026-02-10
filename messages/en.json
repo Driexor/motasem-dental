@@ -276,24 +276,28 @@
       "rating": "4.9 on Google",
       "items": [
         {
-          "name": "Ahmad M.",
+          "name": "Khaled A.",
           "text": "I called the clinic at 2 AM with severe pain, and they answered immediately. Dr. Motasem treated me within 30 minutes and the pain was completely gone. A truly reliable emergency service.",
           "rating": 5,
           "service": "Emergency Care"
         },
         {
-          "name": "Sara A.",
+          "name": "Rana B.",
           "text": "My son broke his tooth while playing. We went to the clinic without an appointment and were seen right away. The doctor was calm and reassuring, and the treatment was quick and painless.",
           "rating": 5,
           "service": "Emergency Care"
         },
         {
-          "name": "Mohammad R.",
+          "name": "Omar H.",
           "text": "My experience with the clinic's emergency service was excellent. Fast response and immediate treatment even on a Friday. I didn't expect to find a clinic open at that hour. Thank you, Dr. Motasem.",
           "rating": 5,
           "service": "Emergency Care"
         }
       ]
+    },
+    "pricing": {
+      "badge": "Free Consultation",
+      "description": "Free emergency assessment on arrival. We explain the full cost before starting treatment — no surprises."
     }
   },
   "LandingGeneral": {
@@ -422,24 +426,28 @@
       "rating": "4.9 on Google",
       "items": [
         {
-          "name": "Ahmad M.",
+          "name": "Heba S.",
           "text": "Excellent experience with Dr. Motasem. He explained everything before treatment and was very gentle. I recommend him to everyone for regular checkups.",
           "rating": 5,
           "service": "Checkup & Cleaning"
         },
         {
-          "name": "Sara A.",
+          "name": "Yousef M.",
           "text": "First time visiting a dentist without feeling scared. The clinic is clean and sterilized, and the doctor is very professional. The cleaning was comfortable and my teeth look bright.",
           "rating": 5,
           "service": "Checkup & Cleaning"
         },
         {
-          "name": "Mohammad R.",
+          "name": "Lina K.",
           "text": "Great service and reasonable prices. Dr. Motasem treats patients like family. The composite fillings he did are indistinguishable from natural teeth.",
           "rating": 5,
           "service": "Checkup & Cleaning"
         }
       ]
+    },
+    "pricing": {
+      "badge": "Free Consultation",
+      "description": "Free initial examination including digital imaging. Competitive prices for all general dentistry services."
     }
   },
   "LandingCosmetic": {
@@ -572,30 +580,34 @@
       "rating": "4.9 on Google",
       "items": [
         {
-          "name": "Ahmad M.",
+          "name": "Tarek N.",
           "text": "I got whitening done by Dr. Motasem and the result is amazing! My teeth are 6 shades lighter in just one session. I smile with so much more confidence now.",
           "rating": 5,
           "service": "Cosmetic Dentistry"
         },
         {
-          "name": "Sara A.",
+          "name": "Noor A.",
           "text": "I got veneers from Dr. Motasem and my life changed! The result looks so natural that nobody noticed they're veneers. I finally love my smile.",
           "rating": 5,
           "service": "Cosmetic Dentistry"
         },
         {
-          "name": "Mohammad R.",
+          "name": "Fadi S.",
           "text": "I was nervous about cosmetic work but Dr. Motasem showed me the expected result with digital design before starting. The final result turned out even better than I expected.",
           "rating": 5,
           "service": "Cosmetic Dentistry"
         }
       ]
+    },
+    "pricing": {
+      "badge": "Free Cosmetic Consultation",
+      "description": "Free consultation with digital smile design preview. We give you an accurate cost estimate before starting."
     }
   },
   "LandingImplants": {
     "meta": {
       "title": "Dental Implants in Amman | Permanent Tooth Replacement | Dr. Motasem",
-      "description": "Get permanent dental implants in Amman with Dr. Motasem Al Basyouni. Natural-looking tooth replacement, advanced techniques & high success rates. Book now."
+      "description": "Dental implants with 95%+ success rate in Amman. Dr. Motasem Al Basyouni replaces missing teeth with permanent, natural-looking implants. Book your free consultation today."
     },
     "hero": {
       "badge": "Advanced Implant Solutions",
@@ -722,24 +734,28 @@
       "rating": "4.9 on Google",
       "items": [
         {
-          "name": "Ahmad M.",
+          "name": "Reem H.",
           "text": "I got two implants with Dr. Motasem and the result is incredible. I can't tell the difference between them and my natural teeth. The procedure was much easier than I expected.",
           "rating": 5,
           "service": "Dental Implants"
         },
         {
-          "name": "Sara A.",
+          "name": "Hussam R.",
           "text": "I was scared of implants but Dr. Motasem explained every step and reassured me. Now I can eat and smile normally again. Highly recommend him.",
           "rating": 5,
           "service": "Dental Implants"
         },
         {
-          "name": "Mohammad R.",
+          "name": "Dina M.",
           "text": "After losing my front teeth I stopped smiling. Dr. Motasem gave me my smile back with implants. They look and feel 100% natural.",
           "rating": 5,
           "service": "Dental Implants"
         }
       ]
+    },
+    "pricing": {
+      "badge": "Free Implant Consultation",
+      "description": "Free assessment including digital imaging and treatment plan. Comfortable installment plans available."
     }
   },
   "LandingOrthodontics": {
@@ -853,7 +869,7 @@
     },
     "gallery": {
       "title": "Real Results from Our Patients",
-      "subtitle": "See the difference before and after treatment",
+      "subtitle": "See real orthodontic cases from our clinic",
       "before": "Before",
       "after": "After"
     },
@@ -872,24 +888,28 @@
       "rating": "4.9 on Google",
       "items": [
         {
-          "name": "Ahmad M.",
+          "name": "Mazen K.",
           "text": "My son got braces with Dr. Motasem and the result is excellent. His teeth are straight and beautiful now. The doctor was patient and great with kids.",
           "rating": 5,
           "service": "Orthodontics"
         },
         {
-          "name": "Sara A.",
+          "name": "Salma K.",
           "text": "I chose clear aligners and nobody noticed them! The result after one year is amazing. Dr. Motasem followed up monthly and was always punctual.",
           "rating": 5,
           "service": "Orthodontics"
         },
         {
-          "name": "Mohammad R.",
+          "name": "Rami D.",
           "text": "I hesitated to get braces at 30 but I decided to go for it and I have no regrets. The payment plan made it affordable and the result is worth every day.",
           "rating": 5,
           "service": "Orthodontics"
         }
       ]
+    },
+    "pricing": {
+      "badge": "Free Orthodontic Consultation",
+      "description": "Free evaluation with a clear treatment plan. Monthly installment plans available to fit your budget."
     }
   },
   "LandingRootCanal": {
@@ -1022,30 +1042,34 @@
       "rating": "4.9 on Google",
       "items": [
         {
-          "name": "Ahmad M.",
+          "name": "Maha T.",
           "text": "I was terrified of root canal treatment but Dr. Motasem calmed me down and I felt no pain at all. The treatment was comfortable and quick. The pain that kept me up at night is completely gone.",
           "rating": 5,
           "service": "Root Canal"
         },
         {
-          "name": "Sara A.",
+          "name": "Basel T.",
           "text": "Dr. Motasem saved my tooth instead of extracting it. The root canal was painless and the crown he placed afterward looks completely natural. Thank you, doctor.",
           "rating": 5,
           "service": "Root Canal"
         },
         {
-          "name": "Mohammad R.",
+          "name": "Alaa J.",
           "text": "I heard so much about root canal pain but my experience with Dr. Motasem was completely different. I felt nothing and my tooth is back to normal.",
           "rating": 5,
           "service": "Root Canal"
         }
       ]
+    },
+    "pricing": {
+      "badge": "Free Assessment",
+      "description": "Free tooth assessment with digital imaging. We explain the full cost before starting treatment."
     }
   },
   "LandingExtractions": {
     "meta": {
       "title": "Tooth Extraction in Amman | Wisdom Teeth Removal | Dr. Motasem",
-      "description": "Safe, comfortable tooth extractions in Amman including wisdom teeth removal. Dr. Motasem Al Basyouni provides expert care with minimal downtime. Book now."
+      "description": "Pain-free tooth extraction in Amman with Dr. Motasem Al Basyouni. Wisdom teeth removal, surgical extractions, and full aftercare at our Jabal Al-Taj clinic. Book today."
     },
     "hero": {
       "badge": "Expert Extraction Care",
@@ -1069,19 +1093,19 @@
       "items": [
         {
           "title": "Simple Tooth Extraction",
-          "description": "For visible teeth that are damaged, decayed beyond repair, or need removal for orthodontic reasons. Quick procedure with fast recovery."
+          "description": "Gentle and precise extraction of visible teeth under effective local anesthesia. We use modern instruments that minimize pressure on surrounding bone and speed up healing. Most simple extractions are completed within just 15-30 minutes."
         },
         {
           "title": "Surgical Extraction",
-          "description": "For teeth that are broken below the gumline or have complex root structures. We use minimally invasive surgical techniques for comfortable removal."
+          "description": "Extraction of complex cases such as teeth broken below the gum line or teeth with curved roots. We use precise surgical techniques that preserve maximum bone for future implant placement if needed."
         },
         {
           "title": "Wisdom Teeth Removal",
-          "description": "Expert removal of impacted, partially erupted, or problematic wisdom teeth. We handle all levels of complexity, from straightforward to fully impacted cases."
+          "description": "Specialized in removing impacted and angled wisdom teeth that cause pain or pressure on adjacent teeth. Precise digital imaging to determine the tooth's position relative to the nerve before extraction, ensuring maximum safety."
         },
         {
           "title": "Immediate Implant Placement",
-          "description": "In qualifying cases, we can place a dental implant immediately after extraction — reducing your total treatment time and number of procedures."
+          "description": "In suitable cases, we place a titanium implant at the extraction site during the same session. This saves you an extra visit and prevents bone loss. We evaluate your case to determine if you're a candidate for immediate implant placement."
         },
         {
           "title": "Bone Preservation",
@@ -1153,7 +1177,7 @@
     },
     "gallery": {
       "title": "Real Results from Our Patients",
-      "subtitle": "See the difference before and after treatment",
+      "subtitle": "See real extraction and restoration cases from our clinic",
       "before": "Before",
       "after": "After"
     },
@@ -1172,24 +1196,28 @@
       "rating": "4.9 on Google",
       "items": [
         {
-          "name": "Ahmad M.",
+          "name": "Samer J.",
           "text": "I had my wisdom tooth removed by Dr. Motasem and it was much easier than I expected. The anesthesia was excellent and I felt no pain. The aftercare instructions were clear.",
           "rating": 5,
           "service": "Tooth Extraction"
         },
         {
-          "name": "Sara A.",
+          "name": "Dana F.",
           "text": "I was terrified of extraction but Dr. Motasem was gentle and calmed me down. The procedure was quick and painless, and healing was faster than I expected.",
           "rating": 5,
           "service": "Tooth Extraction"
         },
         {
-          "name": "Mohammad R.",
+          "name": "Nader F.",
           "text": "I had two teeth extracted and we discussed implant plans right away. I appreciate that he thinks about the future, not just the extraction. A professional and caring doctor.",
           "rating": 5,
           "service": "Tooth Extraction"
         }
       ]
+    },
+    "pricing": {
+      "badge": "Free Assessment",
+      "description": "Free case evaluation with clear explanation of treatment options and costs. No hidden fees."
     }
   }
 }

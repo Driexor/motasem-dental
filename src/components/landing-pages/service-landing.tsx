@@ -42,6 +42,10 @@ interface ServiceLandingProps {
     title: string;
     items: { question: string; answer: string }[];
   };
+  pricing?: {
+    badge: string;
+    description: string;
+  };
   form?: {
     title: string;
     subtitle: string;
@@ -58,6 +62,7 @@ export default function ServiceLandingPage({
   features,
   gallery,
   whyUs,
+  pricing,
   testimonials,
   faq,
   form,
@@ -219,6 +224,22 @@ export default function ServiceLandingPage({
         </div>
         <TrustSection items={trustItems} />
       </section>
+
+      {/* ───────── PRICING INDICATOR ───────── */}
+      {pricing && (
+        <section className="py-12 sm:py-16">
+          <div className="mx-auto max-w-3xl px-4 text-center">
+            <div className="rounded-2xl bg-gradient-to-br from-[var(--primary-50)] to-[var(--primary-100)] border border-[var(--primary-200)] p-8 sm:p-10">
+              <span className="inline-block rounded-full bg-[var(--primary-500)] px-4 py-1.5 text-sm font-bold text-white mb-4">
+                {pricing.badge}
+              </span>
+              <p className="text-lg text-[var(--text-secondary)]">
+                {pricing.description}
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ───────── TESTIMONIALS ───────── */}
       {testimonials && testimonials.items.length > 0 && (

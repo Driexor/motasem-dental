@@ -6,6 +6,13 @@ const NAMESPACE = 'LandingOrthodontics';
 const SERVICE_IMAGE = '/images/services/orthodontics.jpg';
 const SLUG = 'orthodontics';
 
+const GALLERY_CASES = [
+  { before: '/images/gallery/case1-before.jpg', after: '/images/gallery/case1-after.jpg',
+    titleAr: 'تقويم وتجميل', titleEn: 'Orthodontic Treatment' },
+  { before: '/images/gallery/case3-before.jpg', after: '/images/gallery/case3-after.jpg',
+    titleAr: 'تجميل الابتسامة', titleEn: 'Smile Makeover' },
+];
+
 export async function generateMetadata({
   params,
 }: {
@@ -59,9 +66,24 @@ export default async function OrthodonticsPage({
         title: t('features.title'),
         items: t.raw('features.items'),
       }}
+      gallery={{
+        title: t('gallery.title'),
+        subtitle: t('gallery.subtitle'),
+        beforeLabel: t('gallery.before'),
+        afterLabel: t('gallery.after'),
+        cases: GALLERY_CASES.map(c => ({
+          before: c.before,
+          after: c.after,
+          title: locale === 'ar' ? c.titleAr : c.titleEn,
+        })),
+      }}
       whyUs={{
         title: t('whyUs.title'),
         points: t.raw('whyUs.points'),
+      }}
+      pricing={{
+        badge: t('pricing.badge'),
+        description: t('pricing.description'),
       }}
       testimonials={{
         title: t('testimonials.title'),
