@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Check } from 'lucide-react';
+import EmergencyServices from '@/components/sections/emergency-services';
 
 const services = [
   {
@@ -161,6 +162,11 @@ export default async function ServicesPage({
             );
           })}
         </div>
+      </div>
+
+      {/* Emergency Services */}
+      <div id="emergency">
+        <EmergencyServices />
       </div>
     </div>
   );

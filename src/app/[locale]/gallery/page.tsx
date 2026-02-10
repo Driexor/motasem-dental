@@ -100,6 +100,7 @@ export default async function GalleryPage({
                       alt={`${item.title[locale as 'ar' | 'en']} - ${t('before')}`}
                       fill
                       className="object-cover"
+                      sizes="(max-width: 768px) 50vw, 25vw"
                     />
                   </div>
 
@@ -113,6 +114,7 @@ export default async function GalleryPage({
                       alt={`${item.title[locale as 'ar' | 'en']} - ${t('after')}`}
                       fill
                       className="object-cover"
+                      sizes="(max-width: 768px) 50vw, 25vw"
                     />
                   </div>
                 </div>

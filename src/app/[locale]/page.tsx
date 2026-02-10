@@ -3,6 +3,7 @@ import Hero from '@/components/sections/hero';
 import ServicesOverview from '@/components/sections/services-overview';
 import AboutPreview from '@/components/sections/about-preview';
 import CTASection from '@/components/sections/cta-section';
+import EmergencyServices from '@/components/sections/emergency-services';
 
 export default async function HomePage({
   params,
@@ -17,6 +18,7 @@ export default async function HomePage({
       <Hero />
       <ServicesOverview />
       <AboutPreview />
+      <EmergencyServices />
       <CTASection />
     </>
   );

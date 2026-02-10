@@ -65,6 +65,33 @@
     "closed": "Closed",
     "getDirections": "Get Directions"
   },
+  "ContactForm": {
+    "formTitle": "Send us a Message",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Enter your name",
+    "phoneLabel": "Phone Number",
+    "phonePlaceholder": "+962 7X XXX XXXX",
+    "serviceLabel": "Service Type",
+    "servicePlaceholder": "Select a service",
+    "messageLabel": "Message (Optional)",
+    "messagePlaceholder": "Tell us about your case...",
+    "submit": "Send",
+    "submitting": "Sending...",
+    "success": "Your message has been sent successfully! We'll contact you soon.",
+    "error": "An error occurred. Please try again or contact us directly.",
+    "nameRequired": "Name is required",
+    "nameMin": "Name must be at least 2 characters",
+    "phoneRequired": "Phone number is required",
+    "phoneInvalid": "Invalid phone number",
+    "serviceRequired": "Please select a service",
+    "serviceGeneral": "General Dentistry",
+    "serviceCosmetic": "Cosmetic Dentistry",
+    "serviceImplants": "Dental Implants",
+    "serviceOrthodontics": "Orthodontics",
+    "serviceRootCanal": "Root Canal",
+    "serviceExtractions": "Extractions",
+    "serviceEmergency": "Emergency"
+  },
   "WhatsApp": {
     "buttonText": "WhatsApp",
     "tooltip": "Contact via WhatsApp",
@@ -82,6 +109,36 @@
     "rights": "All rights reserved",
     "madeWith": "Made with",
     "inJordan": "in Jordan"
+  },
+  "Emergency": {
+    "title": "Emergency Services",
+    "subtitle": "Available around the clock for all dental emergencies",
+    "available": "Available 24/7",
+    "brokenTooth": {
+      "title": "Broken Tooth",
+      "description": "Immediate treatment for broken or cracked teeth"
+    },
+    "severePain": {
+      "title": "Severe Pain",
+      "description": "Quick relief for acute dental pain"
+    },
+    "swelling": {
+      "title": "Swelling",
+      "description": "Treatment for oral swelling and infections"
+    },
+    "knockedOut": {
+      "title": "Knocked Out Tooth",
+      "description": "Reimplantation of teeth knocked out by accidents"
+    },
+    "lostFilling": {
+      "title": "Lost Filling",
+      "description": "Replacement of lost fillings and crowns"
+    },
+    "bleeding": {
+      "title": "Bleeding",
+      "description": "Stop bleeding and treat mouth injuries"
+    },
+    "callNow": "Call Now for Emergency"
   },
   "Common": {
     "bookAppointment": "Book Appointment",

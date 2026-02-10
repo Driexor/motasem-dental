@@ -65,6 +65,33 @@
     "closed": "مغلق",
     "getDirections": "احصل على الاتجاهات"
   },
+  "ContactForm": {
+    "formTitle": "أرسل لنا رسالة",
+    "nameLabel": "الاسم الكامل",
+    "namePlaceholder": "أدخل اسمك",
+    "phoneLabel": "رقم الهاتف",
+    "phonePlaceholder": "+962 7X XXX XXXX",
+    "serviceLabel": "نوع الخدمة",
+    "servicePlaceholder": "اختر الخدمة",
+    "messageLabel": "رسالة (اختياري)",
+    "messagePlaceholder": "أخبرنا عن حالتك...",
+    "submit": "إرسال",
+    "submitting": "جاري الإرسال...",
+    "success": "تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.",
+    "error": "حدث خطأ. يرجى المحاولة مرة أخرى أو الاتصال بنا مباشرة.",
+    "nameRequired": "الاسم مطلوب",
+    "nameMin": "الاسم يجب أن يكون حرفين على الأقل",
+    "phoneRequired": "رقم الهاتف مطلوب",
+    "phoneInvalid": "رقم الهاتف غير صالح",
+    "serviceRequired": "يرجى اختيار الخدمة",
+    "serviceGeneral": "طب أسنان عام",
+    "serviceCosmetic": "تجميل الأسنان",
+    "serviceImplants": "زراعة الأسنان",
+    "serviceOrthodontics": "تقويم الأسنان",
+    "serviceRootCanal": "علاج العصب",
+    "serviceExtractions": "خلع الأسنان",
+    "serviceEmergency": "طوارئ"
+  },
   "WhatsApp": {
     "buttonText": "واتساب",
     "tooltip": "تواصل عبر واتساب",
@@ -82,6 +109,36 @@
     "rights": "جميع الحقوق محفوظة",
     "madeWith": "صنع بـ",
     "inJordan": "في الأردن"
+  },
+  "Emergency": {
+    "title": "خدمات الطوارئ",
+    "subtitle": "متاحون على مدار الساعة لجميع حالات الطوارئ السنية",
+    "available": "متاح 24/7",
+    "brokenTooth": {
+      "title": "سن مكسور",
+      "description": "علاج فوري للأسنان المكسورة أو المتشققة"
+    },
+    "severePain": {
+      "title": "ألم شديد",
+      "description": "تخفيف سريع لآلام الأسنان الحادة"
+    },
+    "swelling": {
+      "title": "تورم",
+      "description": "علاج التورم والالتهابات الفموية"
+    },
+    "knockedOut": {
+      "title": "سن مخلوع",
+      "description": "إعادة زراعة الأسنان المخلوعة بسبب الحوادث"
+    },
+    "lostFilling": {
+      "title": "حشوة مفقودة",
+      "description": "استبدال الحشوات والتيجان المفقودة"
+    },
+    "bleeding": {
+      "title": "نزيف",
+      "description": "إيقاف النزيف وعلاج إصابات الفم"
+    },
+    "callNow": "اتصل الآن للطوارئ"
   },
   "Common": {
     "bookAppointment": "احجز موعد",

@@ -7,6 +7,7 @@ import { routing } from '@/i18n/routing';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import WhatsAppButton from '@/components/layout/whatsapp-button';
+import CallButton from '@/components/layout/call-button';
 import { generateLocalBusinessSchema, generateWebsiteSchema } from '@/lib/seo';
 
 const inter = Inter({
@@ -17,7 +18,7 @@ const inter = Inter({
 
 const tajawal = Tajawal({
   subsets: ['arabic'],
-  weight: ['400', '500', '700', '800'],
+  weight: ['400', '500', '700'],
   variable: '--font-tajawal',
   display: 'swap',
 });
@@ -130,8 +131,25 @@ export default async function LocaleLayout({
             __html: JSON.stringify(websiteSchema),
           }}
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5F6KD5SQ');`,
+          }}
+        />
       </head>
       <body className={`${inter.variable} ${tajawal.variable} ${fontClass} antialiased min-h-screen flex flex-col`}>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-5F6KD5SQ"
+            height="0"
+            width="0"
+            style={{ display: 'none', visibility: 'hidden' }}
+          />
+        </noscript>
         <NextIntlClientProvider messages={messages}>
           <Header />
           <main className="flex-1">
@@ -139,6 +157,7 @@ export default async function LocaleLayout({
           </main>
           <Footer />
           <WhatsAppButton />
+          <CallButton />
         </NextIntlClientProvider>
       </body>
     </html>

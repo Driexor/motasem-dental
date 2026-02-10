@@ -40,6 +40,7 @@ export default function AboutPreview() {
                   alt={isRTL ? 'د. معتصم البسيوني' : 'Dr. Motasem Al Basyouni'}
                   fill
                   className="object-cover"
+                  sizes="(max-width: 1024px) 90vw, 512px"
                 />
               </div>
 

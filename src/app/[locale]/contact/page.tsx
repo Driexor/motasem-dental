@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Phone, Mail, MapPin, Clock, MessageCircle, Navigation, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '@/lib/constants';
+import ContactForm from '@/components/contact-form';
 
 export async function generateMetadata({
   params,
@@ -170,35 +171,34 @@ export default async function ContactPage({
             </div>
           </div>
 
-          {/* Map */}
-          <div id="map">
-            <div className="bg-[var(--surface-cream)] rounded-2xl overflow-hidden h-full min-h-[400px]">
-              {/* Placeholder for Google Maps */}
-              <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center">
-                <MapPin className="w-16 h-16 text-[var(--primary-300)] mb-4" />
-                <h3 className="text-xl font-bold text-[var(--text-primary)] mb-2">
-                  {isRTL ? 'الموقع' : 'Location'}
-                </h3>
-                <p className="text-[var(--text-secondary)] mb-4">
-                  {SITE_CONFIG.location.address[locale as 'ar' | 'en']}
-                </p>
-                <a
-                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                    'Dr. Motasem Dental Clinic Amman Jordan'
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[var(--primary-600)] hover:bg-[var(--primary-700)] text-white px-6 py-3 rounded-xl font-medium transition-colors"
-                >
-                  <Navigation className="w-5 h-5" />
-                  {t('getDirections')}
-                </a>
-                <p className="text-sm text-[var(--text-muted)] mt-4">
-                  {isRTL
-                    ? 'سيتم تضمين خريطة جوجل هنا'
-                    : 'Google Map will be embedded here'}
-                </p>
-              </div>
+          {/* Contact Form */}
+          <div>
+            <ContactForm />
+          </div>
+        </div>
+
+        {/* Map Section */}
+        <div id="map" className="mt-12">
+          <div className="bg-[var(--surface-cream)] rounded-2xl overflow-hidden min-h-[300px]">
+            <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center">
+              <MapPin className="w-16 h-16 text-[var(--primary-300)] mb-4" />
+              <h3 className="text-xl font-bold text-[var(--text-primary)] mb-2">
+                {isRTL ? 'الموقع' : 'Location'}
+              </h3>
+              <p className="text-[var(--text-secondary)] mb-4">
+                {SITE_CONFIG.location.address[locale as 'ar' | 'en']}
+              </p>
+              <a
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                  'Dr. Motasem Dental Clinic Amman Jordan'
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[var(--primary-600)] hover:bg-[var(--primary-700)] text-white px-6 py-3 rounded-xl font-medium transition-colors"
+              >
+                <Navigation className="w-5 h-5" />
+                {t('getDirections')}
+              </a>
             </div>
           </div>
         </div>
